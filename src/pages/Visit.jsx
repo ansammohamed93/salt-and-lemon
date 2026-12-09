@@ -1,6 +1,6 @@
 import { useState } from "react";
 import Reveal from "../components/Reveal.jsx";
-import DrawLine from "../components/DrawLine.jsx";
+import PageHead from "../components/PageHead.jsx";
 import { useLang } from "../hooks/useLang.jsx";
 import { site } from "../content/site.js";
 import { photo } from "../content/photos.js";
@@ -41,15 +41,10 @@ export default function Visit() {
   const today = new Date().toISOString().slice(0, 10);
 
   return (
-    <section className="page">
-      <div className="container">
-        <Reveal className="page__head">
-          <span className="eyebrow">{v.eyebrow}</span>
-          <h1>{v.title}</h1>
-          <p>{v.text}</p>
-          <DrawLine className="section__rule" />
-        </Reveal>
-
+    <>
+      <PageHead eyebrow={v.eyebrow} title={v.title} text={v.text} />
+      <section className="page">
+        <div className="container">
         <Reveal className="visit__photo">
           <img src={photo("gallery-5")} alt="" loading="lazy" />
         </Reveal>
@@ -148,7 +143,8 @@ export default function Visit() {
             </div>
           </Reveal>
         </div>
-      </div>
-    </section>
+        </div>
+      </section>
+    </>
   );
 }

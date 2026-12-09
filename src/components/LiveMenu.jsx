@@ -38,7 +38,7 @@ export default function LiveMenu() {
                   <img src={meal.image || meal.imageRemote} alt="" loading="lazy" />
                   <div className="mealcard__body">
                     <h3>{isAr ? dishNameAr(meal.id, meal.name) : meal.name}</h3>
-                    {isAr ? <p className="mealcard__en auto">{meal.name}</p> : null}
+                    {isAr ? <p className="mealcard__en">{meal.name}</p> : null}
                     <p className="mealcard__meta">
                       <span>{l.areas[meal.area] || meal.area}</span>
                       <span>{meal.ingredients.length} {l.ingredientsWord}</span>

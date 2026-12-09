@@ -38,14 +38,20 @@ button { font: inherit; color: inherit; }
 .page__head p { color: var(--text-soft); margin: 0; }
 
 .eyebrow {
-  display: inline-block;
-  padding: 4px 12px;
-  font-size: .74rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0;
+  font-size: .76rem;
   font-weight: 700;
-  letter-spacing: .06em;
-  color: var(--primary);
-  background: var(--primary-soft);
-  border-radius: var(--pill);
+  color: var(--accent-ink);
+  background: none;
+}
+.eyebrow::before {
+  content: "";
+  width: 22px;
+  height: 2px;
+  background: var(--lemon);
 }
 
 .btn {
@@ -83,8 +89,30 @@ button { font: inherit; color: inherit; }
 .link-arrow:hover span { transform: translateX(4px); }
 [dir="rtl"] .link-arrow:hover span { transform: scaleX(-1) translateX(4px); }
 
-.page { padding-block: clamp(30px, 4vw, 56px) clamp(50px, 6vw, 88px); }
-.page__head { max-width: 660px; margin-block-end: var(--space-6); }
+.page { padding-block: clamp(34px, 5vw, 64px) clamp(50px, 6vw, 88px); }
+
+/* افتتاحية الصفحات الداخلية: شريط بحري زي البطل، بعنوان تقيل. */
+.pageband { background: var(--sea); color: var(--on-sea); }
+.pageband__inner { padding-block: clamp(40px, 7vh, 96px) clamp(36px, 6vh, 80px); }
+.pageband__kicker { margin: 0; font-size: .78rem; font-weight: 700; color: var(--lemon); }
+.pageband h1 {
+  margin: 12px 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 5.4vw, 4rem);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -.02em;
+  color: #ffffff;
+  max-width: 20ch;
+}
+.pageband__line {
+  margin: 16px 0 0;
+  max-width: 52ch;
+  font-size: clamp(.9rem, 1.15vw, 1rem);
+  line-height: 1.95;
+  color: rgba(255, 255, 255, .72);
+}
+.pageband__rule { margin-block-start: 24px; max-width: 190px; color: var(--lemon); }
 
 /* الموتيف: خط ليموني بيتسحب مرة واحدة */
 .drawline { display: block; color: var(--accent); }

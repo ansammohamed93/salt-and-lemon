@@ -1,17 +1,13 @@
 import { useEffect, useRef, useState } from "react";
 import { useReveal } from "../hooks/useReveal.js";
 
-// The site's one idea: a single mint line. Under a heading it draws once, and
-// used as a divider it draws as the section arrives. Same component everywhere,
-// so the motif is the control and the decoration at the same time.
+// الخط الليموني: بيتسحب مرة واحدة تحت العنوان، وبيتكرر كفاصل بين الأقسام.
 export default function DrawLine({ width = "100%", className = "", thick = 2, curve = 10 }) {
   const [ref, visible] = useReveal({ threshold: 0.4 });
   const pathRef = useRef(null);
   const [len, setLen] = useState(0);
 
-  // The dash has to be measured in screen pixels. A non-scaling stroke is drawn
-  // after the SVG is stretched, so a fixed dash length turns one line into a row
-  // of dashes as the container gets wider.
+  // الطول بالبكسل: الـ stroke مش بيتكبر مع الـ SVG، فطول ثابت بيقسّم الخط لشرط.
   useEffect(() => {
     const el = pathRef.current;
     if (!el) return;
