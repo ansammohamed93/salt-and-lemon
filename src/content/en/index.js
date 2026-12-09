@@ -195,8 +195,8 @@ export const copy = {
     emailLabel: "Email",
     hoursLabel: "Opening hours",
     hours: [
-      { days: "Saturday — Thursday", time: "8:00 am — 12:00 am" },
-      { days: "Friday", time: "10:00 am — 1:00 am" }
+      { days: "Saturday to Thursday", time: "8:00 am to 12:00 am" },
+      { days: "Friday", time: "10:00 am to 1:00 am" }
     ],
     kitchenNote: "The kitchen closes at 11:00 pm",
     mapCta: "Open the map",

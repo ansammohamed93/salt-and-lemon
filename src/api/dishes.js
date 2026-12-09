@@ -16,7 +16,7 @@ const withFlavour = (meals) => {
 
 export const snapshotDishes = () => withFlavour(snapshot.meals.filter(keepDish));
 
-// بترجّع { meals, source } — source بيقول للصفحة تعرض حالة "لايف" ولا "نسخة محفوظة"
+// بترجّع { meals, source }. source بيقول للصفحة تعرض "لايف" ولا "نسخة محفوظة".
 export async function loadDishes({ signal } = {}) {
   // المنيو بقى الـ API بس، فلو الطلب اتعلّق لازم نرجع للنسخة المحفوظة
   // بدل ما الصفحة تفضل فاضية. 8 ثواني سقف، والصفحة نفسها بتقفل الطلب لما تخرج.
