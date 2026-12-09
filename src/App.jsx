@@ -2,7 +2,6 @@ import { Routes, Route } from "react-router-dom";
 import Header from "./components/Header.jsx";
 import Footer from "./components/Footer.jsx";
 import WhatsAppFloat from "./components/WhatsAppFloat.jsx";
-import DemoNotice from "./components/DemoNotice.jsx";
 import Home from "./pages/Home.jsx";
 import Menu from "./pages/Menu.jsx";
 import DishRoute from "./pages/DishRoute.jsx";
@@ -28,7 +27,6 @@ export default function App() {
         </Routes>
       </main>
       <Footer />
-      <DemoNotice />
       <WhatsAppFloat />
     </div>
   );

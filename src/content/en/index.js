@@ -246,7 +246,6 @@ export const copy = {
     hoursTitle: "Hours",
     rights: "All rights reserved.",
     credit: "Designed and developed by {name}",
-    demo: "This site is a concept demo, built to show the design and the code rather than a real business: the menu is pulled from TheMealDB, an open recipe database, and filtered to Mediterranean seafood, the photographs come from the original build, and the opening hours are placeholder."
   },
 
 };
