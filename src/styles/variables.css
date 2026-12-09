@@ -3,24 +3,26 @@
   color-scheme: light;
 
   --font-body: "Cairo", "Segoe UI", system-ui, -apple-system, sans-serif;
-  --font-display: "Fraunces", "Amiri", Georgia, serif;
+  --font-display: "Cairo", "Segoe UI", system-ui, sans-serif;
 
   /* ورق دافي، حبر غامق، زيتوني، ولمونة */
-  --bg: #fbf7ef;
-  --bg-alt: #f5efe2;
-  --surface: #fffdf8;
-  --surface-2: #f1e9d9;
-  --surface-3: #e8ddc8;
-  --text: #241f18;
-  --text-soft: #6d6353;
-  --border: #e4d9c4;
-  --primary: #4f6136;
-  --primary-dark: #3c4b28;
-  --primary-soft: #ecefdd;
-  --on-primary: #fdfbf4;
-  --accent: #d9ab2c;
-  --accent-soft: #fbf0cd;
+  --bg: #ffffff;
+  --bg-alt: #f3f6f6;
+  --surface: #ffffff;
+  --surface-2: #eef3f3;
+  --surface-3: #e2eaea;
+  --text: #12211f;
+  --text-soft: #5b6b68;
+  --border: rgba(18, 33, 31, .14);
+  --primary: #123c4a;
+  --primary-dark: #0c2a34;
+  --primary-soft: rgba(18, 60, 74, .07);
+  --on-primary: #ffffff;
+  --accent: #e0b52a;
+  --accent-soft: rgba(224, 181, 42, .16);
   --terracotta: #b5552e;
+  --sea: #123c4a;
+  --lemon: #e8c33a;
   --shadow-sm: 0 10px 24px -20px rgba(36, 31, 24, .55);
   --shadow-md: 0 30px 70px -46px rgba(36, 31, 24, .6);
   --ring: 0 0 0 4px rgba(79, 97, 54, .18);

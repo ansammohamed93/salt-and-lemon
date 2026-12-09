@@ -47,8 +47,9 @@ export const copy = {
 
   hero: {
     eyebrow: "Kitchen and coffee",
-    title: "A Mediterranean kitchen with a sea mood",
-    text: "Salt & Lemon is a kitchen and coffee bar by the sea in Alexandria. Breakfast until noon, charcoal grills, and coffee roasted every week. Everything is made here, and we know where every ingredient comes from.",
+    title: "Salt & Lemon",
+    titleAccent: "on the Corniche",
+    text: "A kitchen and coffee bar on the Alexandria Corniche. Drag the compass and it names the dish closest to your mood.",
     ctaMenu: "See the menu",
     ctaBook: "Book a table",
     ticker: "SALT & LEMON · ALEXANDRIA · SINCE 2014",

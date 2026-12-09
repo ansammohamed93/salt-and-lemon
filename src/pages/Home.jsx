@@ -15,49 +15,17 @@ export default function Home() {
   return (
     <>
       <section className="hero">
-        <div className="container hero__inner">
-          <Reveal className="hero__copy">
-            <span className="eyebrow">{h.eyebrow}</span>
-            <h1>
-              <span className="hero__line">{isAr ? h.title : h.title}</span>
-            </h1>
-            <p>{h.text}</p>
-            <div className="hero__actions">
-              <Link className="btn btn--primary" to="/menu">{h.ctaMenu}</Link>
-              <Link className="btn btn--ghost" to="/visit">{h.ctaBook}</Link>
+        <div className="hero__band">
+          <div className="container hero__band-inner">
+            <div className="hero__copy">
+              <p className="hero__kicker">{h.eyebrow}</p>
+              <h1>{h.title}<em>{h.titleAccent}</em></h1>
+              <p className="hero__line">{h.text}</p>
             </div>
-            <DrawLine className="hero__rule" />
-          </Reveal>
-
-          <Reveal className="hero__aside" delay={100}>
-            <figure className="hero__photo">
-              <img src={photo("hero")} alt="" loading="eager" />
-            </figure>
-            <div className="hero__note">
-              <span className="hero__note-dot" aria-hidden="true" />
-              <strong>{t.common.openNow}</strong>
-              <span>{h.note} · {h.noteSmall}</span>
+            <div className="hero__compass">
+              <Compass />
             </div>
-            <div className="hero__rating">
-              <strong>{h.ratingValue}</strong>
-              <span>{h.ratingLabel}</span>
-            </div>
-          </Reveal>
-        </div>
-
-        <div className="hero__ticker" aria-hidden="true">
-          <span>{h.ticker} {h.ticker}</span>
-        </div>
-
-        <div className="container">
-          <dl className="hero__stats">
-            {h.stats.map((stat) => (
-              <div key={stat.label}>
-                <dt>{stat.label}</dt>
-                <dd>{stat.value}</dd>
-              </div>
-            ))}
-          </dl>
+          </div>
         </div>
       </section>
 

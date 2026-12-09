@@ -122,3 +122,112 @@
   .hero__aside { align-self: end; }
   .storystrip { grid-template-columns: 1.2fr .8fr; }
 }
+
+/* شريط الهيرو: بحرية عريضة، والبوصلة جواها. */
+.hero { padding-block: 0; }
+.hero__band {
+  display: grid;
+  align-items: center;
+  min-height: calc(100svh - var(--header-h));
+  padding-block: clamp(26px, 5vh, 60px);
+  color: #ffffff;
+  background: var(--sea);
+}
+.hero__band-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 520px);
+  gap: clamp(24px, 4vw, 64px);
+  align-items: center;
+}
+.hero__kicker { margin: 0; font-size: .78rem; color: rgba(255, 255, 255, .62); }
+.hero__copy h1 {
+  margin: 14px 0 18px;
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 6.4vw, 5.2rem);
+  font-weight: 900;
+  line-height: 1.02;
+  letter-spacing: -.02em;
+  color: #ffffff;
+}
+.hero__copy h1 em { display: block; font-style: normal; color: var(--lemon); }
+.hero__line {
+  margin: 0;
+  max-width: 34ch;
+  font-size: clamp(.9rem, 1.2vw, 1rem);
+  line-height: 1.9;
+  color: rgba(255, 255, 255, .74);
+}
+.hero__compass .compass { gap: 14px; }
+.hero__compass .compass__map {
+  padding: 26px 36px;
+  background: rgba(255, 255, 255, .07);
+  border-color: rgba(255, 255, 255, .18);
+  box-shadow: none;
+}
+.hero__compass .compass__pad { background: #ffffff; border-color: rgba(255, 255, 255, .22); }
+.hero__compass .compass__axis { color: rgba(255, 255, 255, .58); }
+.hero__compass .compass__result-label,
+.hero__compass .compass__english,
+.hero__compass .compass__match,
+.hero__compass .compass__hint { color: rgba(255, 255, 255, .7); }
+.hero__compass .compass__result strong { color: #ffffff; }
+.hero__compass .compass__result p { color: rgba(255, 255, 255, .7); }
+.hero__compass .compass__meter { background: rgba(255, 255, 255, .18); }
+.hero__compass .compass__meter span { background: var(--lemon); }
+.hero__compass .compass__chip { color: #ffffff; background: transparent; border-color: rgba(255, 255, 255, .3); }
+.hero__compass .compass__quick-title { color: rgba(255, 255, 255, .58); }
+.hero__compass .compass__link { color: var(--lemon); }
+.hero__compass .btn--primary { color: #12211f; background: var(--lemon); }
+.hero__compass .compass__hint,
+.hero__compass .compass__plate { display: none; }
+
+@media (max-width: 900px) {
+  .hero__band { min-height: 0; padding-block: clamp(22px, 4vh, 40px) clamp(28px, 5vh, 48px); }
+  .hero__band-inner { grid-template-columns: 1fr; gap: clamp(20px, 4vh, 32px); }
+  .hero__copy h1 { font-size: clamp(2.2rem, 11vw, 3.2rem); }
+  .hero__compass .compass__map { padding: 20px 26px; }
+}
+
+/* لوحة البوصلة جوه الشريط: شفافة، والكلام أبيض. */
+.hero__band-inner { grid-template-columns: minmax(0, 1fr) minmax(0, 560px); }
+.hero__compass .compass__panel {
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  color: #ffffff;
+}
+.hero__compass .compass__result strong {
+  display: block;
+  margin-block: 4px 2px;
+  font-size: clamp(1.3rem, 2vw, 1.8rem);
+  font-weight: 700;
+  color: #ffffff;
+}
+.hero__compass .compass__result p { color: rgba(255, 255, 255, .72); font-size: .84rem; }
+.hero__compass .compass__result-label { font-size: .72rem; letter-spacing: .04em; }
+.hero__compass .compass__actions { margin-block-start: 10px; }
+.hero__compass .compass__meter { height: 4px; margin-block-start: 10px; border-radius: 999px; overflow: hidden; }
+.hero__compass .compass__match { font-size: .74rem; }
+.hero__compass .compass__quick { margin-block-start: 14px; }
+.hero__compass .compass__quick-row { display: flex; flex-wrap: wrap; gap: 8px; margin-block-start: 8px; }
+.hero__compass .compass__chip { padding: 7px 14px; font-size: .78rem; border-radius: 999px; cursor: pointer; }
+.hero__compass .compass__chip:hover { background: rgba(255, 255, 255, .12); }
+.wa-float { background: #123c4a !important; color: #ffffff !important; }
+
+.hero__compass, .hero__compass .compass { width: 100%; }
+.hero__compass .compass__map { width: 100%; }
+.hero__compass .compass__result {
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  color: #ffffff;
+}
+.hero__compass .compass__result strong { color: #ffffff; }
+
+.hero__compass .compass__map { max-width: none; }
+.hero__compass .compass__pad { max-width: none; min-height: 430px; }
+
+.hero__compass .compass__pad { min-height: 0; aspect-ratio: 1 / 1; }
+.hero__compass .compass__result { text-align: start; }
