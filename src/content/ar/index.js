@@ -21,6 +21,8 @@ export const copy = {
   meta: { title: "ملح وليمون | مطبخ وقهوة في الإسكندرية" },
 
   common: {
+    email: "ابعتلنا إيميل",
+    map: "الخريطة",
     name: "ملح وليمون",
     nameEn: "Salt & Lemon",
     suffix: "مطبخ وقهوة",

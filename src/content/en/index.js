@@ -21,6 +21,8 @@ export const copy = {
   meta: { title: "Salt & Lemon | Kitchen and coffee in Alexandria" },
 
   common: {
+    email: "Email us",
+    map: "Map",
     name: "Salt & Lemon",
     nameEn: "Salt & Lemon",
     suffix: "Kitchen & coffee",

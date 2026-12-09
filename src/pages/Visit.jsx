@@ -1,6 +1,7 @@
 import { useState } from "react";
 import Reveal from "../components/Reveal.jsx";
 import PageHead from "../components/PageHead.jsx";
+import Contacts from "../components/Contacts.jsx";
 import { useLang } from "../hooks/useLang.jsx";
 import { site } from "../content/site.js";
 import { photo } from "../content/photos.js";
@@ -57,12 +58,8 @@ export default function Visit() {
                 <dd>{isAr ? site.address : site.addressEn}</dd>
               </div>
               <div>
-                <dt>{v.phoneLabel}</dt>
-                <dd><a href={site.phoneHref} dir="ltr">{site.phone}</a></dd>
-              </div>
-              <div>
-                <dt>{v.emailLabel}</dt>
-                <dd><a href={"mailto:" + site.email}>{site.email}</a></dd>
+                <dt>{t.footer.contactTitle}</dt>
+                <dd><Contacts labels={{ whatsapp: t.common.whatsapp, call: t.common.call, email: t.common.email, map: t.common.map }} /></dd>
               </div>
               <div>
                 <dt>{v.hoursLabel}</dt>
@@ -79,7 +76,6 @@ export default function Visit() {
             </dl>
             <div className="visit__actions">
               <a className="btn btn--primary" href={site.whatsapp} target="_blank" rel="noopener noreferrer">{t.common.whatsapp}</a>
-              <a className="btn btn--ghost" href={site.mapUrl} target="_blank" rel="noopener noreferrer">{v.mapCta}</a>
             </div>
           </Reveal>
 

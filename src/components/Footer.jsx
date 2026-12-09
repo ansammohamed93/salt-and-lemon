@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { useLang } from "../hooks/useLang.jsx";
 import { site } from "../content/site.js";
+import Contacts from "./Contacts.jsx";
 import "../styles/footer.css";
 
 export default function Footer() {
@@ -31,8 +32,7 @@ export default function Footer() {
             <h3>{f.contactTitle}</h3>
             <ul>
               <li><span>{isAr ? site.address : site.addressEn}</span></li>
-              <li><a href={site.phoneHref} dir="ltr">{site.phone}</a></li>
-              <li><a href={"mailto:" + site.email}>{site.email}</a></li>
+              <li><Contacts labels={{ whatsapp: t.common.whatsapp, call: t.common.call, email: t.common.email, map: t.common.map }} /></li>
             </ul>
           </div>
 
