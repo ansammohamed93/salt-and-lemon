@@ -1,0 +1,68 @@
+/* الحكاية، آراء الزوار، وزيارتنا. */
+.story__points { display: grid; gap: clamp(18px, 3vw, 26px); margin-block-end: clamp(30px, 4vw, 48px); }
+.story__point { display: grid; gap: 6px; padding-block-start: var(--space-4); border-block-start: 1px solid var(--border); }
+.story__num { font-family: var(--font-display); font-size: .9rem; color: var(--accent); }
+.story__point h2 { margin: 0; font-size: 1.1rem; }
+.story__point p { margin: 0; font-size: .88rem; color: var(--text-soft); line-height: 1.8; }
+.story__quote { margin-block: clamp(28px, 4vw, 46px); padding: clamp(20px, 3vw, 32px); background: var(--accent-soft); border-radius: var(--radius-md); }
+.story__quote blockquote { margin: 0; font-family: var(--font-display); font-size: clamp(1.05rem, 2vw, 1.4rem); line-height: 1.7; }
+.story__quote cite { display: block; margin-block-start: 12px; font-size: .82rem; font-style: normal; color: var(--text-soft); }
+.story__room h2 { margin: 0 0 6px; font-size: 1.25rem; }
+.story__room p { margin: 0 0 var(--space-4); font-size: .9rem; color: var(--text-soft); }
+.story__shots { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.story__shots li { display: flex; gap: 12px; padding: 12px 16px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); font-size: .88rem; }
+.story__shots span { font-family: var(--font-display); color: var(--text-soft); }
+
+.reviews__grid { display: grid; gap: clamp(14px, 2vw, 20px); }
+.review--page { background: var(--surface); }
+
+.visit__grid { display: grid; gap: clamp(18px, 3vw, 30px); }
+.visit__card, .visit__book { padding: clamp(18px, 2.6vw, 28px); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); }
+.visit__card dl { display: grid; gap: var(--space-4); margin: 0 0 var(--space-5); }
+.visit__card dt { font-size: .72rem; letter-spacing: .06em; color: var(--text-soft); margin-block-end: 3px; }
+.visit__card dd { margin: 0; font-size: .92rem; }
+.visit__hours { display: flex; justify-content: space-between; gap: 12px; }
+.visit__hours strong { white-space: nowrap; font-weight: 600; }
+.visit__note { display: block; margin-block-start: 6px; font-size: .8rem; color: var(--text-soft); }
+.visit__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.visit__book h2 { margin: 0 0 6px; font-size: 1.25rem; }
+.visit__book > p { margin: 0 0 var(--space-4); font-size: .88rem; color: var(--text-soft); }
+.visit__form { display: grid; gap: 12px; }
+.visit__form label { display: grid; gap: 5px; font-size: .82rem; }
+.visit__form input, .visit__form select, .visit__form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font: inherit;
+  font-size: .9rem;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xs);
+}
+.visit__form input:focus, .visit__form select:focus, .visit__form textarea:focus { outline: none; box-shadow: var(--ring); border-color: var(--primary); }
+.visit__form small { color: var(--terracotta); font-size: .74rem; }
+.visit__wide { grid-column: 1 / -1; }
+.visit__sent { display: grid; gap: 10px; padding: 16px; background: var(--primary-soft); border-radius: var(--radius-sm); }
+.visit__sent p { margin: 0; font-size: .86rem; color: var(--text-soft); }
+.visit__sent .btn { justify-self: start; }
+.visit__before { margin-block-start: var(--space-5); padding-block-start: var(--space-4); border-block-start: 1px solid var(--border); }
+.visit__before strong { font-size: .86rem; }
+.visit__before ul { margin: 8px 0 0; padding-inline-start: 18px; display: grid; gap: 6px; font-size: .82rem; color: var(--text-soft); }
+
+@media (min-width: 620px) {
+  .story__points { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .reviews__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .visit__form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 900px) {
+  .visit__grid { grid-template-columns: .85fr 1.15fr; align-items: start; }
+}
+
+/* صور المكان */
+.story__gallery { display: grid; gap: 12px; }
+.story__shot { margin: 0; border-radius: var(--radius-sm); overflow: hidden; border: 1px solid var(--border); background: var(--surface); }
+.story__shot img { width: 100%; display: block; aspect-ratio: 4 / 3; object-fit: cover; }
+.story__shot figcaption { padding: 10px 14px; font-size: .82rem; color: var(--text-soft); }
+.visit__photo { margin: 0 0 var(--space-5); border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--border); }
+.visit__photo img { width: 100%; display: block; aspect-ratio: 21 / 9; object-fit: cover; }
+@media (min-width: 760px) { .story__gallery { grid-template-columns: 1fr 1fr; } }

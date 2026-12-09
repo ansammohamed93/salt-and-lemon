@@ -1,0 +1,1391 @@
+{
+ "source": "https://www.themealdb.com/api/json/v1/1",
+ "fetchedAt": "2026-12-09",
+ "filter": {
+  "category": "Seafood",
+  "areas": [
+   "Algerian",
+   "Croatian",
+   "Cypriot",
+   "Egyptian",
+   "France",
+   "French",
+   "Greek",
+   "Italian",
+   "Lebanese",
+   "Libyan",
+   "Maltese",
+   "Moroccan",
+   "Portuguese",
+   "Spanish",
+   "Syrian",
+   "Tunisian",
+   "Turkish"
+  ]
+ },
+ "meals": [
+  {
+   "id": "53147",
+   "name": "Arroz con gambas y calamar",
+   "area": "Spanish",
+   "country": "Spain",
+   "category": "Seafood",
+   "image": "/img/dishes/53147.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/jc6oub1763196663.jpg",
+   "ingredients": [
+    {
+     "item": "Raw King Prawns",
+     "measure": "24"
+    },
+    {
+     "item": "Olive Oil",
+     "measure": "2 tbsp"
+    },
+    {
+     "item": "Onion",
+     "measure": "1 small"
+    },
+    {
+     "item": "Bay Leaf",
+     "measure": "1"
+    },
+    {
+     "item": "Saffron",
+     "measure": "1 pinch"
+    },
+    {
+     "item": "Paella Rice",
+     "measure": "450g"
+    },
+    {
+     "item": "Tomato Puree",
+     "measure": "2 teaspoons"
+    },
+    {
+     "item": "White Wine",
+     "measure": "200ml"
+    },
+    {
+     "item": "Seafood stock",
+     "measure": "650ml"
+    },
+    {
+     "item": "Squid",
+     "measure": "3 Medium"
+    }
+   ],
+   "steps": [
+    "step 1",
+    "Peel and devein most of the prawns (a fishmonger should be able to do this for you), keeping a few whole for decoration, if you like. Heat the olive oil in a large frying pan or shallow flameproof casserole over a medium-low heat and fry the onion for 5 mins until softened. Add the bay leaf, saffron, rice and tomato purée, and cook for 1-2 mins more, stirring.",
+    "step 2",
+    "Pour in the wine and bubble for 1-2 mins, then pour in the seafood stock and 150ml water. Cook for 5 mins, then add the squid, season well and stir to combine. Bring to the boil, then cover and reduce the heat to a gentle simmer. Cook for 12 mins more, adding a little more water if the mixture starts to look dry.",
+    "step 3",
+    "Uncover the pan and stir through the peeled prawns, then arrange any whole prawns on top of the rice mixture. Cover again and simmer for a further 5-6 mins until the prawns are pink and cooked through. Leave to stand for a couple of minutes before serving from the pan."
+   ]
+  },
+  {
+   "id": "53154",
+   "name": "Clam, chorizo & white bean stew",
+   "area": "Spanish",
+   "country": "Spain",
+   "category": "Seafood",
+   "image": "/img/dishes/53154.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/92wbmf1763252334.jpg",
+   "ingredients": [
+    {
+     "item": "Chorizo",
+     "measure": "50g"
+    },
+    {
+     "item": "Onion",
+     "measure": "1 chopped"
+    },
+    {
+     "item": "Garlic Clove",
+     "measure": "1"
+    },
+    {
+     "item": "Parsley",
+     "measure": "Bunch"
+    },
+    {
+     "item": "Vegetable Stock",
+     "measure": "200ml"
+    },
+    {
+     "item": "Tinned Tomatos",
+     "measure": "400g"
+    },
+    {
+     "item": "Butter Beans",
+     "measure": "400g"
+    },
+    {
+     "item": "Sherry vinegar",
+     "measure": "1 teaspoon"
+    },
+    {
+     "item": "Clams",
+     "measure": "600g"
+    },
+    {
+     "item": "Crusty Bread",
+     "measure": "To serve"
+    }
+   ],
+   "steps": [
+    "step 1",
+    "Fry the chorizo in a large frying pan with a lid, over a medium heat until it is starting to crisp up and release its oil. Add the onion and cook for 5 mins until starting to soften. Then add the garlic and finely chopped parsley, and fry for 1 min more.",
+    "step 2",
+    "Pour on the stock and tomatoes. Bring to the boil, reduce the heat, then add the beans and sherry vinegar. Simmer for 10 mins until the liquid is slightly reduced.",
+    "step 3",
+    "Scatter over the clams, cover with the lid and steam for 2-4 mins, shaking the pan occasionally until the clams are open. Have a little taste before seasoning, as the clams can be quite salty. Then scatter over the chopped parsley. Eat with lots of crusty bread."
+   ]
+  },
+  {
+   "id": "53043",
+   "name": "Fish fofos",
+   "area": "Portuguese",
+   "country": "Portugal",
+   "category": "Seafood",
+   "image": "/img/dishes/53043.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/a15wsa1614349126.jpg",
+   "ingredients": [
+    {
+     "item": "Haddock",
+     "measure": "600g"
+    },
+    {
+     "item": "Potatoes",
+     "measure": "300g"
+    },
+    {
+     "item": "Green Chilli",
+     "measure": "1 chopped"
+    },
+    {
+     "item": "Coriander",
+     "measure": "3 tbs"
+    },
+    {
+     "item": "Cumin Seeds",
+     "measure": "1 tsp"
+    },
+    {
+     "item": "Pepper",
+     "measure": "1/2 tsp"
+    },
+    {
+     "item": "Garlic",
+     "measure": "3 cloves"
+    },
+    {
+     "item": "Ginger",
+     "measure": "2 pieces"
+    },
+    {
+     "item": "Flour",
+     "measure": "2 tbs"
+    },
+    {
+     "item": "Eggs",
+     "measure": "3"
+    },
+    {
+     "item": "Breadcrumbs",
+     "measure": "75g"
+    },
+    {
+     "item": "Vegetable Oil",
+     "measure": "For frying"
+    }
+   ],
+   "steps": [
+    "Put the fish into a lidded pan and pour over enough water to cover. Bring to a simmer and gently poach for 10 minutes over a low heat with the lid on. Drain and flake the fish.",
+    "Put the fish, potato, green chilli, coriander, cumin, black pepper, garlic and ginger in a large bowl. Season, add the rice flour, mix well and break in 1 egg. Stir the mixture and divide into 15, then form into small logs. Break the remaining eggs into a bowl and whisk lightly. Put the breadcrumbs into another bowl. Dip each fofo in the beaten egg followed by the breadcrumb mixture. Chill for 20 minutes.",
+    "Heat 1cm of oil in a large frying pan over a medium heat. Fry the fofos in batches for 2 minutes on each side, turning gently to get an even golden brown colour all over. Drain on kitchen paper and repeat with the remaining fofos.",
+    "For the onion salad, mix together the onion, coriander and lemon juice with a pinch of salt. Serve with the fofos and mango chutney."
+   ]
+  },
+  {
+   "id": "52918",
+   "name": "Fish Stew with Rouille",
+   "area": "France",
+   "country": "France",
+   "category": "Seafood",
+   "image": "/img/dishes/52918.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/vptqpw1511798500.jpg",
+   "ingredients": [
+    {
+     "item": "Prawns",
+     "measure": "6 large"
+    },
+    {
+     "item": "Olive Oil",
+     "measure": "3 tbs"
+    },
+    {
+     "item": "Dry White Wine",
+     "measure": "150ml"
+    },
+    {
+     "item": "Fish Stock",
+     "measure": "200ml"
+    },
+    {
+     "item": "Fennel",
+     "measure": "1 small finely diced"
+    },
+    {
+     "item": "Onion",
+     "measure": "1 small finely diced"
+    },
+    {
+     "item": "Garlic",
+     "measure": "3 cloves Chopped"
+    },
+    {
+     "item": "Potatoes",
+     "measure": "1 large"
+    },
+    {
+     "item": "Orange",
+     "measure": "1"
+    },
+    {
+     "item": "Star Anise",
+     "measure": "1"
+    },
+    {
+     "item": "Bay Leaf",
+     "measure": "1"
+    },
+    {
+     "item": "Harissa Spice",
+     "measure": "1 1/2 tsp"
+    },
+    {
+     "item": "Tomato Puree",
+     "measure": "2 tbs"
+    },
+    {
+     "item": "Chopped Tomatoes",
+     "measure": "400g"
+    },
+    {
+     "item": "Mussels",
+     "measure": "Handful"
+    },
+    {
+     "item": "White Fish",
+     "measure": "200g"
+    },
+    {
+     "item": "Thyme",
+     "measure": "2"
+    },
+    {
+     "item": "Bread",
+     "measure": "to serve"
+    }
+   ],
+   "steps": [
+    "Twist the heads from the prawns, then peel away the legs and shells, but leave the tails intact. Devein each prawn. Fry the shells in 1 tbsp oil for 5 mins, until dark pink and golden in patches. Add the wine, boil down by two thirds, then pour in the stock. Strain into a jug, discarding the shells.",
+    "Heat the rest of the oil in a deep frying pan or casserole. Add the fennel, onion and garlic, season, then cover and gently cook for 10 mins until softened. Meanwhile, peel the potato and cut into 2cm-ish chunks. Put into a pan of cold water, bring to the boil and cook for 5 mins until almost tender. Drain in a colander.",
+    "Peel a strip of zest from the orange. Put the zest, star anise, bay and ½ tsp harissa into the pan. Fry gently, uncovered, for 5-10 mins, until the vegetables are soft, sweet and golden.",
+    "Stir in the tomato purée, cook for 2 mins, then add the tomatoes and stock. Simmer for 10 mins until the sauce thickens slightly. Season to taste. The sauce can be made ahead, then reheated later in the day. Meantime, scrub the mussels or clams and pull away any stringy beards. Any that are open should be tapped sharply on the worktop – if they don’t close after a few seconds, discard them.",
+    "Reheat the sauce if necessary, then stir the potato, chunks of fish and prawns very gently into the stew. Bring back to the boil, then cover and gently simmer for 3 mins. Scatter the mussels or clams over the stew, then cover and cook for 2 mins more or until the shells have opened wide. Discard any that remain closed. The chunks of fish should flake easily and the prawns should be pink through. Scatter with the thyme leaves.",
+    "To make the quick rouille, stir the rest of the harissa through the mayonnaise. Serve the stew in bowls, topped with spoonfuls of rouille, which will melt into the sauce and enrich it. Have some good bread ready, as you’ll definitely want to mop up the juices."
+   ]
+  },
+  {
+   "id": "53178",
+   "name": "Fried calamari",
+   "area": "Spanish",
+   "country": "Spain",
+   "category": "Seafood",
+   "image": "/img/dishes/53178.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/yhi46r1763330279.jpg",
+   "ingredients": [
+    {
+     "item": "Squid",
+     "measure": "300g"
+    },
+    {
+     "item": "Plain Flour",
+     "measure": "200g"
+    },
+    {
+     "item": "Capers",
+     "measure": "2 tblsp"
+    },
+    {
+     "item": "Garlic",
+     "measure": "1 clove peeled crushed"
+    },
+    {
+     "item": "Mayonnaise",
+     "measure": "5 tblsp"
+    },
+    {
+     "item": "Vegetable Oil",
+     "measure": "For frying"
+    },
+    {
+     "item": "Lemon",
+     "measure": "To serve"
+    }
+   ],
+   "steps": [
+    "step 1",
+    "Cut the squid into rings about ½cm thick. Tip the flour into a freezer bag and season well. Add the capers, then give everything a good shake to mix together. Tip the squid into the bag, then shake again until all the rings are well coated. Mix together the garlic and mayonnaise, then place in a serving bowl.",
+    "step 2",
+    "Pour some oil into a large pan until it comes about 7cm up the sides, but the pan is no more than a third full. Place over a medium heat and let the oil warm up. To test that the oil is ready, place a small piece of bread in the pan – it should sizzle when it touches the oil.",
+    "step 3",
+    "Remove a handful of squid from the flour and shake off any excess. Gently drop into the oil, then cook for about 3 mins until crisp. Remove with a slotted spoon and place on kitchen paper. Repeat with the remaining squid. Serve straight away with the mayonnaise and lemon wedges."
+   ]
+  },
+  {
+   "id": "53144",
+   "name": "Gambas al ajillo",
+   "area": "Spanish",
+   "country": "Spain",
+   "category": "Seafood",
+   "image": "/img/dishes/53144.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/ze8uwg1763196123.jpg",
+   "ingredients": [
+    {
+     "item": "Raw King Prawns",
+     "measure": "12"
+    },
+    {
+     "item": "Garlic Clove",
+     "measure": "3"
+    },
+    {
+     "item": "Olive Oil",
+     "measure": "100 ml"
+    },
+    {
+     "item": "Cayenne Pepper",
+     "measure": "3"
+    },
+    {
+     "item": "Parsley",
+     "measure": "1 tablespoon chopped"
+    }
+   ],
+   "steps": [
+    "step 1",
+    "Peel the prawns, leaving the tails intact, and, using a cocktail stick, remove the digestive tracts. Or, if you are using a frying pan rather than a terracotta pot, you can cook the prawns in their shells. Season with a little sea salt.",
+    "step 2",
+    "Put the garlic, olive oil and chillies in a flameproof terracotta pot or frying pan and set over a high heat. When the garlic starts to turn golden, add the prawns and cook for 1-2 mins on each side until just pink. Sprinkle over the chopped parsley and some freshly cracked black pepper, and serve immediately. If using a terracotta pot, you can take that straight to the table, but be careful with it as the oil and terracotta will remain hot for several minutes."
+   ]
+  },
+  {
+   "id": "52764",
+   "name": "Garides Saganaki",
+   "area": "Greek",
+   "country": "Greece",
+   "category": "Seafood",
+   "image": "/img/dishes/52764.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/wuvryu1468232995.jpg",
+   "ingredients": [
+    {
+     "item": "Raw king prawns",
+     "measure": "500g"
+    },
+    {
+     "item": "Olive oil",
+     "measure": "3 tablespoons"
+    },
+    {
+     "item": "Chopped onion",
+     "measure": "1"
+    },
+    {
+     "item": "Freshly chopped parsley",
+     "measure": "pinch"
+    },
+    {
+     "item": "White wine",
+     "measure": "250ml"
+    },
+    {
+     "item": "Chopped tomatoes",
+     "measure": "1 (400g) tin"
+    },
+    {
+     "item": "Minced garlic",
+     "measure": "1/2 teaspoon"
+    },
+    {
+     "item": "Cubed Feta cheese",
+     "measure": "1 (200g) pack"
+    }
+   ],
+   "steps": [
+    "Place the prawns in a pot and add enough water to cover. Boil for 5 minutes. Drain, reserving the liquid, and set aside.",
+    "Heat 2 tablespoons of oil in a saucepan. Add the onion; cook and stir until soft. Mix in the parsley, wine, tomatoes, garlic and remaining olive oil. Simmer, stirring occasionally, for about 30 minutes, or until the sauce is thickened.",
+    "While the sauce is simmering, the prawns should become cool enough to handle. First remove the legs by pinching them, and then pull off the shells, leaving the head and tail on.",
+    "When the sauce has thickened, stir in the prawns. Bring to a simmer again if the sauce has cooled with the prawns, and cook for about 5 minutes. Add the feta and remove from the heat. Let stand until the cheese starts to melt. Serve warm with slices of crusty bread.",
+    "Though completely untraditional, you can add a few tablespoons of stock or passata to this recipe to make a delicious pasta sauce. Toss with pasta after adding the feta, and serve."
+   ]
+  },
+  {
+   "id": "53180",
+   "name": "Garlicky prawns with sherry",
+   "area": "Spanish",
+   "country": "Spain",
+   "category": "Seafood",
+   "image": "/img/dishes/53180.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/u2lhqb1763331899.jpg",
+   "ingredients": [
+    {
+     "item": "Olive Oil",
+     "measure": "3  tablespoons"
+    },
+    {
+     "item": "Garlic",
+     "measure": "3 cloves Chopped"
+    },
+    {
+     "item": "Prawns",
+     "measure": "400g"
+    },
+    {
+     "item": "Dry sherry",
+     "measure": "2 tbsp"
+    },
+    {
+     "item": "Parsley",
+     "measure": "Handful"
+    }
+   ],
+   "steps": [
+    "step 1",
+    "Heat the olive oil in a large frying pan. Tip in the garlic slices and cook for a few secs. Then stir through the prawns and cook for a couple of mins until they start to turn pink.",
+    "step 2",
+    "Pour over the sherry and cook for a few mins more, just until the prawns are cooked through. Sprinkle with parsley before serving."
+   ]
+  },
+  {
+   "id": "53041",
+   "name": "Grilled Portuguese sardines",
+   "area": "Portuguese",
+   "country": "Portugal",
+   "category": "Seafood",
+   "image": "/img/dishes/53041.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/lpd4wy1614347943.jpg",
+   "ingredients": [
+    {
+     "item": "Sardines",
+     "measure": "8"
+    },
+    {
+     "item": "Olive Oil",
+     "measure": "2 tbs"
+    },
+    {
+     "item": "Garlic",
+     "measure": "3 cloves"
+    },
+    {
+     "item": "Paprika",
+     "measure": "1 tbs"
+    },
+    {
+     "item": "Lemon",
+     "measure": "1/2"
+    },
+    {
+     "item": "Rosemary",
+     "measure": "4 sprigs"
+    },
+    {
+     "item": "Red Chilli",
+     "measure": "1"
+    }
+   ],
+   "steps": [
+    "Put all of the ingredients, except the sardines, into a bowl and mix together with some seasoning. Pour into a baking dish, add the sardines and toss really well. Cover and chill for a few hours.",
+    "Heat a BBQ or griddle pan until hot. Cook the sardines for 4-5 minutes on each side or until really caramelised and charred. Put onto a serving plate, drizzle with oil, sprinkle with a little more paprika and squeeze over the lemon wedges."
+   ]
+  },
+  {
+   "id": "52777",
+   "name": "Mediterranean Pasta Salad",
+   "area": "Italian",
+   "country": "Italy",
+   "category": "Seafood",
+   "image": "/img/dishes/52777.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/wvqpwt1468339226.jpg",
+   "ingredients": [
+    {
+     "item": "mozzarella balls",
+     "measure": "200 g"
+    },
+    {
+     "item": "baby plum tomatoes",
+     "measure": "250 g"
+    },
+    {
+     "item": "fresh basil",
+     "measure": "1  bunch"
+    },
+    {
+     "item": "farfalle",
+     "measure": "350 g"
+    },
+    {
+     "item": "extra virgin olive oil",
+     "measure": "3  tablespoons"
+    },
+    {
+     "item": "Green Olives",
+     "measure": "40 g"
+    },
+    {
+     "item": "tuna",
+     "measure": "200 g"
+    },
+    {
+     "item": "salt",
+     "measure": "to taste"
+    },
+    {
+     "item": "pepper",
+     "measure": "to taste"
+    }
+   ],
+   "steps": [
+    "Bring a large saucepan of salted water to the boil",
+    "Add the pasta, stir once and cook for about 10 minutes or as directed on the packet.",
+    "Meanwhile, wash the tomatoes and cut into quarters. Slice the olives. Wash the basil.",
+    "Put the tomatoes into a salad bowl and tear the basil leaves over them. Add a tablespoon of olive oil and mix.",
+    "When the pasta is ready, drain into a colander and run cold water over it to cool it quickly.",
+    "Toss the pasta into the salad bowl with the tomatoes and basil.",
+    "Add the sliced olives, drained mozzarella balls, and chunks of tuna. Mix well and let the salad rest for at least half an hour to allow the flavours to mingle.",
+    "Sprinkle the pasta with a generous grind of black pepper and drizzle with the remaining olive oil just before serving."
+   ]
+  },
+  {
+   "id": "53151",
+   "name": "Paella",
+   "area": "Spanish",
+   "country": "Spain",
+   "category": "Seafood",
+   "image": "/img/dishes/53151.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/9bl20p1763248192.jpg",
+   "ingredients": [
+    {
+     "item": "Olive Oil",
+     "measure": "3 tablespoons"
+    },
+    {
+     "item": "Raw tiger prawns",
+     "measure": "10"
+    },
+    {
+     "item": "Parsley",
+     "measure": "Bunch"
+    },
+    {
+     "item": "Dry sherry",
+     "measure": "100 ml"
+    },
+    {
+     "item": "Mussels",
+     "measure": "500g"
+    },
+    {
+     "item": "Saffron",
+     "measure": "Pinch"
+    },
+    {
+     "item": "Chorizo",
+     "measure": "150g"
+    },
+    {
+     "item": "Onion",
+     "measure": "1 chopped"
+    },
+    {
+     "item": "Garlic",
+     "measure": "3 cloves"
+    },
+    {
+     "item": "Squid",
+     "measure": "1 medium"
+    },
+    {
+     "item": "Tomato",
+     "measure": "2"
+    },
+    {
+     "item": "Paella Rice",
+     "measure": "250g"
+    },
+    {
+     "item": "Broad Beans",
+     "measure": "100g"
+    },
+    {
+     "item": "Lemon Zest",
+     "measure": "1"
+    }
+   ],
+   "steps": [
+    "step 1",
+    "Heat 1 tbsp of the oil in a wide, shallow pan. Add the prawn heads and parsley stalks and sizzle until the heads turn pink, then mash with a potato masher. Pour over the sherry or wine and 300ml water, season with salt and simmer for 10 mins to make a stock, mashing the prawn heads as they cook.",
+    "step 2",
+    "Scatter the mussels into the pan, cover the pan loosely with a lid or tea towel, then put over a high heat for 3-4 mins until the mussels just open. Stir to release the mussel juices, then pour the contents of the pan into a colander set over a large bowl containing the saffron. Let the saffron steep in the stock – you will need 700ml in total, so top up with water if needed and give everything a good stir. Pick the mussels out from the colander, then set aside.",
+    "step 3",
+    "Wipe out the pan and add the rest of the olive oil. Sizzle the chorizo until it releases its oil, then add the onion and garlic and cook until softened. Add the squid and turn over until it turns white. Add the tomatoes and cook down for a minute, then pour over most of the stock, give everything a good stir and bring to the boil. Scatter the rice over the stock, stir well once, then boil vigorously for 5 mins. Reduce the heat to the lowest setting and slowly simmer for 10 mins without stirring until the rice has absorbed most of the liquid.",
+    "step 4",
+    "Tuck the prawn tails into the rice and simmer for 5 mins, turning them over until cooked through. Stir through the mussels and broad beans or peas. Taste the rice – if it is still a little raw but the pan is dry, add a splash more stock and continue to cook; if it’s too soupy, then increase the heat to cook off the last of the stock.",
+    "step 5",
+    "Once the rice is just cooked, turn off the heat and cover with a tea towel for a few minutes. Scatter over the parsley leaves and lemon zest, then season with smoked salt if you like. Stir everything once, then serve straight from the pan, with lemon wedges on the side."
+   ]
+  },
+  {
+   "id": "53152",
+   "name": "Pan-fried hake, white bean & chorizo broth",
+   "area": "Spanish",
+   "country": "Spain",
+   "category": "Seafood",
+   "image": "/img/dishes/53152.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/4yjart1763248459.jpg",
+   "ingredients": [
+    {
+     "item": "Dried white beans",
+     "measure": "450g"
+    },
+    {
+     "item": "Garlic",
+     "measure": "4 cloves"
+    },
+    {
+     "item": "Bay Leaves",
+     "measure": "2"
+    },
+    {
+     "item": "Thyme",
+     "measure": "1 teaspoon"
+    },
+    {
+     "item": "Olive Oil",
+     "measure": "6 tablespoons"
+    },
+    {
+     "item": "Bread",
+     "measure": "100g"
+    },
+    {
+     "item": "Chorizo",
+     "measure": "100g"
+    },
+    {
+     "item": "Onion",
+     "measure": "1"
+    },
+    {
+     "item": "Paprika",
+     "measure": "3 tsp"
+    },
+    {
+     "item": "Chicken Stock",
+     "measure": "1 L"
+    },
+    {
+     "item": "Parsley",
+     "measure": "Handful"
+    },
+    {
+     "item": "Hake",
+     "measure": "6"
+    }
+   ],
+   "steps": [
+    "step 1",
+    "Drain the beans, then tip into a large pan with 2 litres of water. Simmer with the whole garlic cloves, bay leaves and thyme for 30 mins or until cooked and tender. Remove from the heat and set aside.",
+    "step 2",
+    "Meanwhile, heat 2 tbsp oil in a frying pan. Fry the bread with the remaining garlic clove. When golden and crisp, scoop out and drain on kitchen paper. Add the chorizo to the pan, fry until crisp, tip out and keep warm with the bread.",
+    "step 3",
+    "Add another 2 tbsp oil and the onion to the pan, and cook for 5 mins until softened. Stir in the paprika. Drain the beans and add to the onions with the chicken stock and 2 tsp salt. Cook for 5-10 mins. Stir through the parsley and keep warm.",
+    "step 4",
+    "Season the hake and heat the remaining 2 tbsp oil in the frying pan. Put the hake, skin-side down, in the pan and cook for 3-5 mins over a mediumhigh heat to crisp up the skin. Flip the fish over and cook for a further 3-5 mins until cooked through. Spoon the white bean mix into bowls, place the hake on top and finish with the fried bread, chorizo and a little more thyme."
+   ]
+  },
+  {
+   "id": "53045",
+   "name": "Portuguese fish stew (Caldeirada de peixe)",
+   "area": "Portuguese",
+   "country": "Portugal",
+   "category": "Seafood",
+   "image": "/img/dishes/53045.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/do7zps1614349775.jpg",
+   "ingredients": [
+    {
+     "item": "Onions",
+     "measure": "2 finely chopped"
+    },
+    {
+     "item": "Red Pepper",
+     "measure": "1 Diced"
+    },
+    {
+     "item": "Coriander",
+     "measure": "Small bunch"
+    },
+    {
+     "item": "Red Chilli",
+     "measure": "1 small"
+    },
+    {
+     "item": "Garlic",
+     "measure": "3 cloves"
+    },
+    {
+     "item": "Dry White Wine",
+     "measure": "400ml"
+    },
+    {
+     "item": "Saffron",
+     "measure": "Pinch"
+    },
+    {
+     "item": "Bay Leaf",
+     "measure": "1"
+    },
+    {
+     "item": "Potatoes",
+     "measure": "300g"
+    },
+    {
+     "item": "Plum Tomatoes",
+     "measure": "400g"
+    },
+    {
+     "item": "Cod",
+     "measure": "600g"
+    },
+    {
+     "item": "Squid",
+     "measure": "300g"
+    },
+    {
+     "item": "Tiger Prawns",
+     "measure": "8"
+    },
+    {
+     "item": "Clams",
+     "measure": "500g"
+    },
+    {
+     "item": "Mussels",
+     "measure": "500g"
+    },
+    {
+     "item": "Baguette",
+     "measure": "1 sliced"
+    }
+   ],
+   "steps": [
+    "Heat a drizzle of oil in a large, deep-sided frying pan, and fry the onion and pepper on a medium heat until softened but not browned. Finely chop the coriander stalks (keep the leaves for later), and add to the pan with the chilli and chopped garlic. Fry for another few minutes. Add the wine, saffron and bay leaf and let it simmer until reduced by half.",
+    "Add the potatoes, tomatoes, and 300ml water and bring to a gentle boil. Break up the tomatoes with a spoon on the side of the pan and simmer for 20-25 minutes until the potatoes are just tender, and the tomatoes have broken down.",
+    "Season well, then gently push the fish into the sauce, and arrange the squid, prawns, clams and mussels on the surface. Put the lid on and cook for 6-8 minutes until the mussel and clam shells have opened, the prawns are cooked and the fish is flaky. Toast the bread, rub lightly with the halved garlic clove and drizzle with olive oil. Serve the stew scatted with chopped coriander leaves, and the toasts for dunking."
+   ]
+  },
+  {
+   "id": "53174",
+   "name": "Prawns with Romesco sauce",
+   "area": "Spanish",
+   "country": "Spain",
+   "category": "Seafood",
+   "image": "/img/dishes/53174.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/u03xhi1763308917.jpg",
+   "ingredients": [
+    {
+     "item": "Red Pepper",
+     "measure": "1"
+    },
+    {
+     "item": "Garlic Clove",
+     "measure": "3 Large"
+    },
+    {
+     "item": "Red Chilli",
+     "measure": "1 large"
+    },
+    {
+     "item": "Tomato",
+     "measure": "1 large"
+    },
+    {
+     "item": "Shelled Hazelnuts",
+     "measure": "10"
+    },
+    {
+     "item": "Almonds",
+     "measure": "10"
+    },
+    {
+     "item": "Parsley",
+     "measure": "3 sprigs"
+    },
+    {
+     "item": "Bread",
+     "measure": "1 sliced"
+    },
+    {
+     "item": "Olive Oil",
+     "measure": "120ml"
+    },
+    {
+     "item": "Red Wine Vinegar",
+     "measure": "2 tblsp"
+    },
+    {
+     "item": "Tiger Prawns",
+     "measure": "400g"
+    }
+   ],
+   "steps": [
+    "step 1",
+    "Prepare ahead - halve the pepper lengthways and remove the seeds and stalk. Line a grill pan with foil and put the pepper halves, skin side up, on the grill pan with the whole garlic cloves, chilli and tomato. Grill for 2 minutes, turn the tomato, then grill for a further 2 minutes. Remove the tomato with a large spoon, then peel, quarter and remove the seeds. Then chop the tomato roughly.",
+    "step 2",
+    "Continue grilling the pepper, chilli and garlic for 4-5 minutes, until the pepper and chilli skins have blackened and the garlic is starting to soften (the garlic skin will start to split when it is ready). When cool enough to handle, peel and halve the chilli, and scrape out and discard the seeds. Peel the pepper and roughly chop both the pepper and chilli.",
+    "step 3",
+    "Spread nuts over the foil and grill until toasted. Finely chop the nuts and parsley in a food processor. Tip into a small bowl.",
+    "step 4",
+    "Heat 3 tablespoons of oil in a frying pan, add the pepper, garlic and chilli and fry for 3 minutes. Tear up the bread and add to the pan, turning it in the oil until lightly browned. Pulse in food processor with the tomatoes, salt, vinegar and oil until roughly chopped. Tip into a bowl. Leave to cool and store in fridge for up to 3 days.",
+    "step 5",
+    "On the day add the nuts and parsley to the sauce and mix. Serve in a small bowl on a plate with the peeled prawns. Supply cocktail sticks for spearing the prawns."
+   ]
+  },
+  {
+   "id": "52823",
+   "name": "Salmon Prawn Risotto",
+   "area": "Italian",
+   "country": "Italy",
+   "category": "Seafood",
+   "image": "/img/dishes/52823.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/xxrxux1503070723.jpg",
+   "ingredients": [
+    {
+     "item": "butter",
+     "measure": "50g/2oz"
+    },
+    {
+     "item": "onion",
+     "measure": "1 finely chopped"
+    },
+    {
+     "item": "rice",
+     "measure": "150g"
+    },
+    {
+     "item": "white wine",
+     "measure": "125ml"
+    },
+    {
+     "item": "vegetable stock",
+     "measure": "1 litre hot"
+    },
+    {
+     "item": "lemon",
+     "measure": "The juice and zest of one"
+    },
+    {
+     "item": "King Prawns",
+     "measure": "240g large"
+    },
+    {
+     "item": "salmon",
+     "measure": "150g"
+    },
+    {
+     "item": "asparagus",
+     "measure": "100g tips blanched briefly in boiling water"
+    },
+    {
+     "item": "black pepper",
+     "measure": "ground"
+    },
+    {
+     "item": "Parmesan",
+     "measure": "50g shavings"
+    }
+   ],
+   "steps": [
+    "Melt the butter in a thick-based pan and gently cook the onion without colour until it is soft.",
+    "Add the rice and stir to coat all the grains in the butter",
+    "Add the wine and cook gently stirring until it is absorbed",
+    "Gradually add the hot stock, stirring until each addition is absorbed. Keep stirring until the rice is tender",
+    "Season with the lemon juice and zest, and pepper to taste. (there will probably be sufficient saltiness from the salmon to not need to add salt) Stir gently to heat through",
+    "Serve scattered with the Parmesan and seasonal vegetables.",
+    "Grill the salmon and gently place onto the risotto with the prawns and asparagus"
+   ]
+  },
+  {
+   "id": "53171",
+   "name": "Salt cod tortilla",
+   "area": "Spanish",
+   "country": "Spain",
+   "category": "Seafood",
+   "image": "/img/dishes/53171.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/njj1681763297231.jpg",
+   "ingredients": [
+    {
+     "item": "Olive Oil",
+     "measure": "4 tbsp"
+    },
+    {
+     "item": "Onion",
+     "measure": "1 Large Chopped"
+    },
+    {
+     "item": "Jersey Royal Potatoes",
+     "measure": "300g"
+    },
+    {
+     "item": "Garlic",
+     "measure": "2 cloves chopped"
+    },
+    {
+     "item": "Egg",
+     "measure": "8"
+    },
+    {
+     "item": "Parsley",
+     "measure": "2 1/2 Tbs"
+    },
+    {
+     "item": "Salt Cod",
+     "measure": "300g"
+    }
+   ],
+   "steps": [
+    "step 1",
+    "Heat half the oil in a frying pan, and sauté the onion over a medium heat until soft and pale gold – this will take about 8 mins. Remove from the pan, set aside, and add the potatoes to the pan. Cook until they are tender but not falling apart, carefully turning every so often. Cover the pan some of the time to help the slices cook through. Add the onions back to the pan along with the garlic and cook for another 4 mins. Tip into a bowl with the eggs, parsley and some seasoning and mix together. Leave to sit for half an hour.",
+    "step 2",
+    "Meanwhile, put the cod in a saucepan and cover with water. Bring up to a simmer. Remove from the heat, cover and leave for 10 mins. Drain, leave to cool and remove the skin and any bones. Break into large flakes and add to the potato and egg mixture.",
+    "step 3",
+    "Heat the rest of the oil in a non-stick frying pan. Pour in the tortilla mix and cook over a medium-low heat until it is just set and coming away from the sides of the pan. You might need to cover it to help the centre set. Be careful not to overcook it. Put a spatula underneath the tortilla every so often to make sure it isn’t sticking. Slide the tortilla onto a plate, then put the pan on top and flip the tortilla into it, uncooked side-down. Cook over a low heat until golden, or grill until just set. Leave to cool a little before serving."
+   ]
+  },
+  {
+   "id": "52836",
+   "name": "Seafood fideuà",
+   "area": "Spanish",
+   "country": "Spain",
+   "category": "Seafood",
+   "image": "/img/dishes/52836.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/wqqvyq1511179730.jpg",
+   "ingredients": [
+    {
+     "item": "Mussels",
+     "measure": "400g"
+    },
+    {
+     "item": "Prawns",
+     "measure": "8"
+    },
+    {
+     "item": "Saffron",
+     "measure": "2 pinches"
+    },
+    {
+     "item": "Vermicelli Pasta",
+     "measure": "350g"
+    },
+    {
+     "item": "Olive Oil",
+     "measure": "5 tblsp"
+    },
+    {
+     "item": "Onions",
+     "measure": "1 large"
+    },
+    {
+     "item": "Garlic",
+     "measure": "3 cloves"
+    },
+    {
+     "item": "Paprika",
+     "measure": "2 tbs"
+    },
+    {
+     "item": "Monkfish",
+     "measure": "1 tail"
+    },
+    {
+     "item": "Baby Squid",
+     "measure": "4"
+    },
+    {
+     "item": "Fish Stock",
+     "measure": "650ml"
+    },
+    {
+     "item": "Tomatoes",
+     "measure": "2 large"
+    },
+    {
+     "item": "Lemon",
+     "measure": "Juice of 1"
+    },
+    {
+     "item": "Parsley",
+     "measure": "Topping"
+    }
+   ],
+   "steps": [
+    "Boil the kettle. Empty the mussels into a colander and run under cold water. Throw away any with broken shells. Pick through the shells, tapping each one on the side of the sink – they should be closed or should slowly close when tapped – if they stay open, throw them away. If any of the shells still have barnacles or stringy beards attached, pull them off with a cutlery knife and rinse the shells well. Keep in the colander, covered with a cold, damp cloth, until you’re ready to cook. Peel the prawn shells on the body section only – leave the heads and tails intact. Score down the backs and pull out any gritty entrails. Chill until you’re ready to cook.",
+    "Put the saffron in a small cup, cover with 50ml kettle-hot water and set aside for 10 mins. If using vermicelli, put in a bowl and crush to little pieces (about 1cm long) with your hands.",
+    "Heat the oil in a large frying pan with at least a 3cm lip, or a 40cm paella pan. Add the onion and stir around the pan for 5 mins until soft. Add the garlic and cook for 1 min more, then tip in the vermicelli and cook for 5 mins, stirring from time to time, until the vermicelli is toasted brown. Stir in the paprika.",
+    "Keeping the heat moderate, stir through the monkfish, squid and saffron with its water, seasoning well. Spread the ingredients out in an even layer, then pour over the hot stock and scatter the tomatoes on top. Bring to a simmer, then cover the whole dish with a tight-fitting lid (or foil). Turn the heat to medium and cook for 6 mins.",
+    "Uncover and stir to incorporate the dry top layer of pasta. Push the mussels into the pasta so the hinges are buried in the bottom of the dish, and they stand straight up. Arrange the prawns on top, cover tightly and cook for another 6 mins or until the mussels are open, the prawns are pink and the pasta is cooked through. Leave to simmer for another 2-3 mins to cook off most of the remaining liquid (leave a little in the pan to prevent the pasta from sticking together). Allow to sit for 2-3 mins, then squeeze over the lemon juice and arrange the wedges on top. Scatter with parsley before serving."
+   ]
+  },
+  {
+   "id": "53167",
+   "name": "Seafood rice",
+   "area": "Spanish",
+   "country": "Spain",
+   "category": "Seafood",
+   "image": "/img/dishes/53167.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/5r5rvx1763287943.jpg",
+   "ingredients": [
+    {
+     "item": "Olive Oil",
+     "measure": "1 tbsp"
+    },
+    {
+     "item": "Leek",
+     "measure": "1 sliced"
+    },
+    {
+     "item": "Chorizo",
+     "measure": "110g"
+    },
+    {
+     "item": "Turmeric",
+     "measure": "1 teaspoon"
+    },
+    {
+     "item": "Rice",
+     "measure": "300g"
+    },
+    {
+     "item": "Fish Stock",
+     "measure": "1 L"
+    },
+    {
+     "item": "Peas",
+     "measure": "200g"
+    },
+    {
+     "item": "Frozen Seafood mix",
+     "measure": "400g"
+    }
+   ],
+   "steps": [
+    "step 1",
+    "Heat the oil in a deep frying pan, then soften the leek for 5 mins without browning. Add the chorizo and fry until it releases its oils. Stir in the turmeric and rice until coated by the oils, then pour in the stock. Bring to the boil, then simmer for 15 mins, stirring occasionally.",
+    "step 2",
+    "Tip in the peas and cook for 5 mins, then stir in the seafood to heat through for a final 1-2 mins cooking or until rice is cooked. Check for seasoning and serve immediately with lemon wedges."
+   ]
+  },
+  {
+   "id": "53184",
+   "name": "Spanish rice & prawn one-pot",
+   "area": "Spanish",
+   "country": "Spain",
+   "category": "Seafood",
+   "image": "/img/dishes/53184.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/sl6vqv1763335988.jpg",
+   "ingredients": [
+    {
+     "item": "Onion",
+     "measure": "1 sliced"
+    },
+    {
+     "item": "Red Pepper",
+     "measure": "1 sliced"
+    },
+    {
+     "item": "Green Pepper",
+     "measure": "1 sliced"
+    },
+    {
+     "item": "Chorizo",
+     "measure": "50g"
+    },
+    {
+     "item": "Garlic",
+     "measure": "2 cloves minced"
+    },
+    {
+     "item": "Olive Oil",
+     "measure": "1 tblsp"
+    },
+    {
+     "item": "Basmati Rice",
+     "measure": "250g"
+    },
+    {
+     "item": "Tinned Tomatos",
+     "measure": "400g"
+    },
+    {
+     "item": "Prawns",
+     "measure": "200g"
+    }
+   ],
+   "steps": [
+    "step 1",
+    "Boil the kettle. In a non-stick frying or shallow pan with a lid, fry the onion, peppers, chorizo and garlic in the oil over a high heat for 3 mins. Stir in the rice and chopped tomatoes with 500ml boiling water, cover, then cook over a high heat for 12 mins.",
+    "step 2",
+    "Uncover, then stir – the rice should be almost tender. Stir in the prawns, with a splash more water if the rice is looking dry, then cook for another min until the prawns are just pink and rice tender."
+   ]
+  },
+  {
+   "id": "53182",
+   "name": "Spanish seafood rice",
+   "area": "Spanish",
+   "country": "Spain",
+   "category": "Seafood",
+   "image": "/img/dishes/53182.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/c6ghxm1763335584.jpg",
+   "ingredients": [
+    {
+     "item": "Olive Oil",
+     "measure": "1 tblsp"
+    },
+    {
+     "item": "Onion",
+     "measure": "1 chopped"
+    },
+    {
+     "item": "Red Pepper",
+     "measure": "1"
+    },
+    {
+     "item": "Yellow Pepper",
+     "measure": "1"
+    },
+    {
+     "item": "Garlic Clove",
+     "measure": "2 sliced"
+    },
+    {
+     "item": "Paella Rice",
+     "measure": "250g"
+    },
+    {
+     "item": "Vegetable Stock",
+     "measure": "800ml"
+    },
+    {
+     "item": "Saffron",
+     "measure": "Pinch"
+    },
+    {
+     "item": "Frozen Seafood mix",
+     "measure": "400g"
+    },
+    {
+     "item": "Lemon",
+     "measure": "Juice of 1/2"
+    },
+    {
+     "item": "Parsley",
+     "measure": "Handful"
+    }
+   ],
+   "steps": [
+    "step 1",
+    "Heat the oil in a large saucepan and soften the onion for 6-7 mins. Add the pepper and garlic, cook for 2 mins more, then stir in the paella rice and cook for 1 min, stirring to coat.",
+    "step 2",
+    "Pour in the stock, add the saffron and bring to the boil. Cook, uncovered, at a gentle bubble, for 20 mins, stirring occasionally until the rice is tender.",
+    "step 3",
+    "Stir in the seafood and lemon juice and cook for 2 mins or until piping hot and completely cooked through. Serve in warm bowls scattered with the parsley."
+   ]
+  },
+  {
+   "id": "53040",
+   "name": "Spring onion and prawn empanadas",
+   "area": "Portuguese",
+   "country": "Portugal",
+   "category": "Seafood",
+   "image": "/img/dishes/53040.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/1c5oso1614347493.jpg",
+   "ingredients": [
+    {
+     "item": "Spring Onions",
+     "measure": "1  bunch"
+    },
+    {
+     "item": "Olive Oil",
+     "measure": "Dash"
+    },
+    {
+     "item": "Red Chilli",
+     "measure": "1 finely sliced"
+    },
+    {
+     "item": "Garlic",
+     "measure": "1 clove"
+    },
+    {
+     "item": "Prawns",
+     "measure": "350g"
+    },
+    {
+     "item": "Feta",
+     "measure": "75g"
+    },
+    {
+     "item": "Butter",
+     "measure": "15g"
+    },
+    {
+     "item": "Plain Flour",
+     "measure": "250g"
+    },
+    {
+     "item": "Egg",
+     "measure": "1 Seperated"
+    },
+    {
+     "item": "White Wine Vinegar",
+     "measure": "1/2 tsp"
+    }
+   ],
+   "steps": [
+    "To make the dough, rub the butter into the flour and then add the egg white and half the yolk (keep the rest), vinegar, a pinch of salt and enough cold water to make a soft dough. Knead on a floured surface until smooth and then wrap and rest for 30 minutes.",
+    "Heat the oven to 180c/fan 160c/gas 4. Trim the green ends of the spring onions and then finely slice the rest. Heat a little oil in a pan and fry them gently until soft but not browned. Add the chilli and garlic, stir and then add the prawns and cook until they are opaque. Season well. Scoop out the prawns and bubble the juices until they thicken, then add back the prawns.",
+    "Divide the empanada dough into eight balls and roll out to thin circles on a floured surface. Put some filling on one half of the dough, sprinkle the feta on top and fold the other half over. Trim the edge and then fold and crimp the dough together so the empanada is tightly sealed, put it on an oiled baking sheet either on its side or sitting on its un-crimped edge like a cornish pasty. Repeat with the remaining dough and mixture. Mix the leftover egg yolk with a splash of water and brush the top of the empanadas.",
+    "Bake for 30 minutes or until golden and slightly crisp around the edges."
+   ]
+  },
+  {
+   "id": "52975",
+   "name": "Tuna and Egg Briks",
+   "area": "Tunisian",
+   "country": "Tunisia",
+   "category": "Seafood",
+   "image": "/img/dishes/52975.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/2dsltq1560461468.jpg",
+   "ingredients": [
+    {
+     "item": "Olive Oil",
+     "measure": "2 tbs"
+    },
+    {
+     "item": "Spring Onions",
+     "measure": "8"
+    },
+    {
+     "item": "Spinach",
+     "measure": "200g"
+    },
+    {
+     "item": "Filo Pastry",
+     "measure": "4"
+    },
+    {
+     "item": "Tuna",
+     "measure": "1 can"
+    },
+    {
+     "item": "Eggs",
+     "measure": "2"
+    },
+    {
+     "item": "Hotsauce",
+     "measure": "Dash"
+    },
+    {
+     "item": "Tomatoes",
+     "measure": "4 Chopped"
+    },
+    {
+     "item": "Cucumber",
+     "measure": "1/4"
+    },
+    {
+     "item": "Lemon Juice",
+     "measure": "1 tbs"
+    },
+    {
+     "item": "Apricot Jam",
+     "measure": "4 tbs"
+    }
+   ],
+   "steps": [
+    "Heat 2 tsp of the oil in a large saucepan and cook the spring onions over a low heat for 3 minutes or until beginning to soften. Add the spinach, cover with a tight-fitting lid and cook for a further 2–3 minutes or until tender and wilted, stirring once or twice. Tip the mixture into a sieve or colander and leave to drain and cool.",
+    "Using a saucer as a guide, cut out 24 rounds about 12.5 cm (5 in) in diameter from the filo pastry, cutting 6 rounds from each sheet. Stack the filo rounds in a pile, then cover with cling film to prevent them from drying out.",
+    "When the spinach mixture is cool, squeeze out as much excess liquid as possible, then transfer to a bowl. Add the tuna, eggs, hot pepper sauce, and salt and pepper to taste. Mix well.",
+    "Preheat the oven to 200°C (400°F, gas mark 6). Take one filo round and very lightly brush with some of the remaining oil. Top with a second round and brush with a little oil, then place a third round on top and brush with oil.",
+    "Place a heaped tbsp of the filling in the middle of the round, then fold the pastry over to make a half-moon shape. Fold in the edges, twisting them to seal, and place on a non-stick baking sheet. Repeat with the remaining pastry and filling to make 8 briks in all.",
+    "Lightly brush the briks with the remaining oil. Bake for 12–15 minutes or until the pastry is crisp and golden brown.",
+    "Meanwhile, combine the tomatoes and cucumber in a bowl and sprinkle with the lemon juice and seasoning to taste. Serve the briks hot with this salad and the chutney."
+   ]
+  },
+  {
+   "id": "52852",
+   "name": "Tuna Nicoise",
+   "area": "France",
+   "country": "France",
+   "category": "Seafood",
+   "image": "/img/dishes/52852.jpg",
+   "imageRemote": "https://www.themealdb.com/images/media/meals/yypwwq1511304979.jpg",
+   "ingredients": [
+    {
+     "item": "Potatoes",
+     "measure": "450g"
+    },
+    {
+     "item": "Olive Oil",
+     "measure": "2 tblsp"
+    },
+    {
+     "item": "Eggs",
+     "measure": "4"
+    },
+    {
+     "item": "Red Wine Vinegar",
+     "measure": "1 tbls"
+    },
+    {
+     "item": "Capers",
+     "measure": "2 tblsp"
+    },
+    {
+     "item": "Sunflower Oil",
+     "measure": "50g"
+    },
+    {
+     "item": "Red Onions",
+     "measure": "½"
+    },
+    {
+     "item": "Spinach",
+     "measure": "100g"
+    },
+    {
+     "item": "Tuna",
+     "measure": "400g"
+    }
+   ],
+   "steps": [
+    "Heat oven to 200C/fan 180C/gas 6. Toss the potatoes with 2 tsp oil and some seasoning. Tip onto a large baking tray, then roast for 20 mins, stirring halfway, until crisp, golden and cooked through.",
+    "Meanwhile, put eggs in a small pan of water, bring to the boil, then simmer for 8-10 mins, depending on how you like them cooked. Plunge into a bowl of cold water to cool for a few mins. Peel away the shells, then cut into halves.",
+    "In a large salad bowl, whisk together the remaining oil, red wine vinegar, capers and chopped tomatoes. Season, tip in the onion, spinach, tuna and potatoes, then gently toss together. Top with the eggs, then serve straight away."
+   ]
+  }
+ ]
+}
