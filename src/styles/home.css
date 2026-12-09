@@ -189,7 +189,6 @@
 }
 
 /* لوحة البوصلة جوه الشريط: شفافة، والكلام أبيض. */
-.hero__band-inner { grid-template-columns: minmax(0, 1fr) minmax(0, 560px); }
 .hero__compass .compass__panel {
   padding: 0;
   background: transparent;
@@ -231,3 +230,16 @@
 
 .hero__compass .compass__pad { min-height: 0; aspect-ratio: 1 / 1; }
 .hero__compass .compass__result { text-align: start; }
+
+/* البوصلة على الموبايل: تحت الكلام، والملصقات محبوسة جوه الكادر. */
+@media (max-width: 900px) {
+  .hero__band-inner { grid-template-columns: 1fr; }
+  .hero__compass .compass__map { overflow: hidden; padding: 22px 26px; }
+  .hero__compass .compass__pad { width: 100%; }
+  .hero__compass .compass__axis { font-size: .64rem; }
+}
+
+@media (max-width: 900px) {
+  .hero__compass .compass__map { padding: 24px 40px; }
+  .hero__compass .compass__axis { font-size: .6rem; }
+}
