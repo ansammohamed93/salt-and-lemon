@@ -211,32 +211,10 @@ export const copy = {
       "More than 8 people? Message us on WhatsApp and we will set the table up.",
       "The terrace runs until midnight, and closes if it rains."
     ],
-    form: {
-      name: "Name",
-      namePlaceholder: "e.g. Ahmed Mohamed",
-      phone: "Mobile",
-      phonePlaceholder: "01xxxxxxxxx",
-      day: "Day",
-      time: "Time",
-      timePlaceholder: "Pick a time",
-      guests: "Guests",
-      notes: "Notes (optional)",
-      notesPlaceholder: "e.g. a table on the terrace",
-      submit: "Send the booking request",
-      required: "This field is required",
-      nameShort: "Please enter your full name (at least 3 characters)",
-      phoneInvalid: "Enter a valid Egyptian mobile number, e.g. 01012345678",
-      dayPast: "Pick today or a later day",
-      whatsappIntro: "I would like to book a table at Salt & Lemon",
-      successTitle: "Request received",
-      successText: "We will call the number you left to confirm. In a hurry? Send the request on WhatsApp.",
-      successWhatsapp: "Send on WhatsApp",
-      successReset: "Book another table",
-      times: [
-        "12:00 pm", "1:00 pm", "2:00 pm", "3:00 pm", "4:00 pm", "5:00 pm",
-        "6:00 pm", "7:00 pm", "8:00 pm", "9:00 pm", "10:00 pm", "11:00 pm"
-      ]
-    }
+      form: {
+        cta: "Book a table on WhatsApp",
+        whatsappIntro: "I would like to book a table at Salt & Lemon",
+      },
   },
 
   footer: {

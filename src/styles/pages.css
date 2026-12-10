@@ -87,3 +87,5 @@
 @media (min-width: 900px) {
   .visit__grid { grid-template-columns: .9fr 1.1fr; gap: clamp(40px, 6vw, 90px); }
 }
+
+.visit__cta { margin-block-start: 14px; }
