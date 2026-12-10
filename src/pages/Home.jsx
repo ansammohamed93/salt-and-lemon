@@ -1,12 +1,13 @@
 import { Link } from "react-router-dom";
 import Reveal from "../components/Reveal.jsx";
-import DrawLine from "../components/DrawLine.jsx";
+import PortfolioHero from "../components/PortfolioHero.jsx";
 import Compass from "../components/Compass.jsx";
 import { useLang } from "../hooks/useLang.jsx";
 import { site } from "../content/site.js";
-import { photo } from "../content/photos.js";
 import "../styles/home.css";
 
+
+const loadSite = () => import("../sites/salt-and-lemon.js");
 
 export default function Home() {
   const { t, isAr } = useLang();
@@ -14,20 +15,15 @@ export default function Home() {
 
   return (
     <>
-      <section className="hero">
-        <div className="hero__band">
-          <div className="container hero__band-inner">
-            <div className="hero__copy">
-              <p className="hero__kicker">{h.eyebrow}</p>
-              <h1>{h.title}<em>{h.titleAccent}</em></h1>
-              <p className="hero__line">{h.text}</p>
-            </div>
-            <div className="hero__compass">
-              <Compass />
-            </div>
-          </div>
+      <PortfolioHero loadSite={loadSite}>
+        <p className="light-hero__kicker">{h.eyebrow}</p>
+        <h1>{h.title}<em>{h.titleAccent}</em></h1>
+        <p className="light-hero__line">{h.text}</p>
+        <div className="light-hero__actions">
+          <Link className="btn btn--primary" to="/menu">{h.ctaMenu}</Link>
+          <Link className="btn btn--ghost" to="/visit">{h.ctaBook}</Link>
         </div>
-      </section>
+      </PortfolioHero>
 
       <section className="section">
         <div className="container">

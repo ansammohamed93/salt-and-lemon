@@ -1,0 +1,91 @@
+.light-hero {
+  --pin-top: var(--header-h, 68px);
+  --hero-ink: #10394a;
+  --hero-accent: #305e77;
+  --hero-top: #c5e8f7;
+  --hero-bottom: #9ac4d4;
+  --hero-paper: #ebf7fa;
+  --hero-dark-ink: #f0f8ff;
+  --hero-dark-accent: #fce777;
+  --hero-dark-top: #0d2332;
+  --hero-dark-bottom: #102c3a;
+  --hero-dark-paper: #123344;
+  position: relative;
+  min-height: calc(155svh - var(--pin-top));
+  color: var(--hero-ink);
+  background: var(--hero-paper);
+}
+.light-hero__pin {
+  min-height: calc(100svh - var(--pin-top));
+  position: sticky;
+  top: var(--pin-top);
+  display: grid;
+  isolation: isolate;
+  align-items: stretch;
+  background: linear-gradient(165deg, var(--hero-top), var(--hero-paper) 58%, var(--hero-bottom));
+}
+.light-hero__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 42%) minmax(0, 58%);
+  align-items: stretch;
+  width: min(100%, 1650px);
+  margin-inline: auto;
+}
+[dir="ltr"] .light-hero__layout { grid-template-columns: minmax(0, 40%) minmax(0, 60%); }
+.light-hero__copy {
+  position: relative;
+  z-index: 1;
+  align-self: center;
+  padding: 46px 8px 46px clamp(36px, 7vw, 144px);
+}
+[dir="rtl"] .light-hero__copy { padding: 46px clamp(36px, 7vw, 144px) 46px 8px; }
+.light-hero__kicker { font-weight: 700; font-size: .82rem; margin: 0 0 17px; }
+[dir="ltr"] .light-hero__kicker { text-transform: uppercase; letter-spacing: .16em; }
+.light-hero__copy h1 {
+  color: inherit;
+  font-size: clamp(2.55rem, 4.55vw, 5rem);
+  line-height: 1.12;
+  margin: 0;
+  text-wrap: balance;
+}
+[dir="ltr"] .light-hero__copy h1 { font-size: clamp(2.2rem, 3.85vw, 4.45rem); line-height: 1.04; }
+.light-hero__copy h1 em { display: block; margin-top: .08em; font-style: normal; color: var(--hero-accent); }
+.light-hero__line { font-size: clamp(.96rem, 1.35vw, 1.17rem); line-height: 1.65; max-width: 35ch; margin: 23px 0 0; }
+.light-hero__copy a:not(.btn) { color: inherit; }
+.light-hero__actions { display: flex; gap: 10px 16px; flex-wrap: wrap; align-items: center; margin-top: 24px; }
+.light-hero__model { position: relative; min-width: 0; min-height: 450px; direction: ltr; }
+.light-hero__model canvas {
+  position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0;
+  mask-image: linear-gradient(90deg, transparent, #000 22%, #000 76%, transparent), linear-gradient(0deg, transparent, #000 20%, #000 77%, transparent);
+  mask-composite: intersect;
+}
+.light-hero__model canvas.is-ready { opacity: 1; }
+.light-hero__controls { padding: 1.25rem max(var(--gutter, 24px), 12vw) 2.5rem; }
+.light-hero__original { margin-block: 28px 0; }
+[data-theme="dark"] .light-hero {
+  --hero-ink: var(--hero-dark-ink);
+  --hero-accent: var(--hero-dark-accent);
+  --hero-top: var(--hero-dark-top);
+  --hero-bottom: var(--hero-dark-bottom);
+  --hero-paper: var(--hero-dark-paper);
+}
+@media (max-width: 760px) {
+  .light-hero { --pin-top: 62px; min-height: calc(140svh - var(--pin-top)); }
+  .light-hero__layout, [dir="ltr"] .light-hero__layout { grid-template-columns: 1fr; grid-template-rows: auto minmax(310px, 1fr); }
+  .light-hero__copy, [dir="rtl"] .light-hero__copy { padding: 34px 25px 4px; }
+  .light-hero__copy h1, [dir="ltr"] .light-hero__copy h1 { font-size: clamp(2rem, 9vw, 3.3rem); }
+  .light-hero__kicker { margin-bottom: 10px; }
+  .light-hero__line { margin-top: 12px; }
+  .light-hero__actions { margin-top: 15px; }
+  .light-hero__model { min-height: clamp(320px, 49svh, 485px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .light-hero { min-height: auto; }
+  .light-hero__pin { position: relative; top: 0; }
+}
+
+.light-hero { --hero-top:#a1b9c8; --hero-paper:#deebec; --hero-bottom:#91aeba; }
+.light-hero__pin { background:radial-gradient(ellipse 88% 38% at 52% 51%,var(--hero-paper),transparent 94%), linear-gradient(178deg,var(--hero-top) 5%,var(--hero-paper) 45%,var(--hero-bottom) 100%); }
+.light-hero__model canvas { mask-image:radial-gradient(ellipse 76% 78% at 50% 50%,#000 42%,transparent 75%); }
+[data-theme="dark"] .light-hero { --hero-top:#16384b; --hero-paper:#1a3947; --hero-bottom:#183845; }
+.light-hero { --hero-accent: #245568; }
