@@ -245,7 +245,7 @@ export const copy = {
     contactTitle: "Contact",
     hoursTitle: "Hours",
     rights: "All rights reserved.",
-    credit: "Designed and developed by {name}",
+    credit: "تصميم وتطوير: {name}",
   },
 
 };
