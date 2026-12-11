@@ -71,3 +71,7 @@
   .signature__ings li { opacity: 1; transform: none; }
   .signature__figure img { transform: none; }
 }
+
+/* الصورة على لون البراند: مفيش تدوير ولا كادر، الطبق هو الشكل. */
+.signature__figure.is-plate { background: var(--ember); }
+.signature__figure.is-plate img { object-fit: contain; transform: scale(calc(1.02 - var(--p, 0) * .04)); }

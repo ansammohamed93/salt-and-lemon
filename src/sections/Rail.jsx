@@ -1,15 +1,15 @@
 import { Link } from "react-router-dom";
 import ScrollStage from "../motion/ScrollStage.jsx";
-import { dishPhoto } from "../content/photos.js";
+import { hasPlate, platePhoto } from "../content/photos.js";
 import { useLang } from "../hooks/useLang.jsx";
 import { dishName, priceLabel } from "../lib/dish.js";
 import "../styles/rail.css";
 
-// شريط أفقي بيتحرك مع النزول: المنيو كله بيمشي قدامك.
+// شريط أفقي بيتحرك مع النزول: أطباق المنيو اللي ليها صورة، على لون البراند.
 export default function Rail({ menu }) {
   const { t, isAr } = useLang();
   const r = t.rail;
-  const dishes = menu.filter((d) => d.section !== "sweets").slice(0, 10);
+  const dishes = menu.filter(hasPlate).slice(0, 10);
 
   return (
     <ScrollStage className="rail" height={240} label={r.title}>
@@ -25,7 +25,7 @@ export default function Rail({ menu }) {
             <li className="rail__item" key={dish.id}>
               <Link to={`/menu/${dish.id}`}>
                 <span className="rail__frame">
-                  <img src={dishPhoto(dish.id)} alt="" loading="lazy" decoding="async" />
+                  <img src={platePhoto(dish.id)} alt="" loading="lazy" decoding="async" />
                   <span className="rail__num">{String(i + 1).padStart(2, "0")}</span>
                 </span>
                 <span className="rail__meta">

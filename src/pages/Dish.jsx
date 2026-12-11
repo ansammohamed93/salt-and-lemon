@@ -10,6 +10,7 @@ import { usePageTitle } from "../hooks/usePageTitle.js";
 import { dishName, priceLabel } from "../lib/dish.js";
 import { ingredientAr, measureAr } from "../content/ingredients.js";
 import { site } from "../content/site.js";
+import { hasPlate, platePhoto } from "../content/photos.js";
 import "../styles/dish.css";
 
 // صفحة الطبق: صورة كبيرة، مكوّنات، طريقة، والطلب.
@@ -32,15 +33,18 @@ export default function Dish() {
     );
   }
 
-  const src = source === "saved" ? `${import.meta.env.BASE_URL}${dish.local}` : dish.image;
+  const plate = hasPlate(dish);
+  const src = plate ? platePhoto(dish.id) : source === "saved" ? `${import.meta.env.BASE_URL}${dish.local}` : dish.image;
   const related = menu.filter((d) => d.section === dish.section && d.id !== dish.id).slice(0, 3);
 
   return (
     <article className="dish" ref={ref}>
-      <div className="dish__hero">
-        <figure className="dish__figure">
-          <img src={src} alt="" decoding="async" />
-        </figure>
+      <div className={`dish__hero ${plate ? "is-plate" : "is-type"}`.trim()}>
+        {plate ? (
+          <figure className="dish__figure">
+            <img src={src} alt="" decoding="async" />
+          </figure>
+        ) : null}
         <div className="dish__band container">
           <Link className="dish__back" to="/menu">{t.dish.back}</Link>
           <Words as="h1" className="dish__title" text={dishName(dish, isAr)} />
@@ -55,7 +59,7 @@ export default function Dish() {
       </div>
 
       <div className="container dish__body">
-        <section className="dish__ings">
+        <section className={`dish__ings ${isAr ? "is-wide" : ""}`.trim()}>
           <h2>{t.dish.ingredients}</h2>
           <ul>
             {dish.ingredients.map((ing, i) => (
@@ -67,6 +71,7 @@ export default function Dish() {
           </ul>
         </section>
 
+        {isAr ? null : (
         <section className="dish__steps">
           <h2>{t.dish.method}</h2>
           <ol>
@@ -79,6 +84,7 @@ export default function Dish() {
           </ol>
           <p className="dish__source">{t.dish.source}</p>
         </section>
+        )}
       </div>
 
       <div className="dish__order">

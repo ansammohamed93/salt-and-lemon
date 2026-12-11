@@ -77,3 +77,27 @@
 
   .dish__relatedgrid { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* الطبق اللي ليه صورة: الصورة على لون البراند، مش صورة كاملة العرض. */
+.dish__hero.is-plate { background: var(--ember); }
+.dish__hero.is-plate .dish__figure {
+  height: auto;
+  display: grid;
+  place-items: center;
+  background: var(--ember);
+  padding-block: calc(var(--header-h) + clamp(10px, 3vh, 30px)) clamp(10px, 3vh, 30px);
+}
+.dish__hero.is-plate .dish__figure img {
+  width: min(66vh, 620px);
+  height: auto;
+  object-fit: contain;
+  transform: none;
+}
+
+/* طبق من غير صورة: كلام ومساحة، والهيرو غامق زي باقي الصفحات. */
+.dish__hero.is-type { background: var(--ink); padding-block-start: calc(var(--header-h) + clamp(30px, 8vh, 90px)); }
+.dish__hero.is-type .dish__band { padding-block-start: 0; }
+
+.dish__ings.is-wide { grid-column: 1 / -1; }
+
+.dish__ings.is-wide ul { max-width: 760px; }

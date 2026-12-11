@@ -3,6 +3,7 @@ import ScrollStage from "../motion/ScrollStage.jsx";
 import { useLang } from "../hooks/useLang.jsx";
 import { dishName, priceLabel } from "../lib/dish.js";
 import { ingredientAr } from "../content/ingredients.js";
+import { hasPlate, platePhoto } from "../content/photos.js";
 import "../styles/signature.css";
 
 // طبق الشيف: الصورة بتكبر مع السكرول، والمكوّنات بتطلع سطر ورا سطر.
@@ -11,7 +12,8 @@ export default function Signature({ dish, source }) {
   const s = t.signature;
   if (!dish) return null;
   const shown = dish.ingredients.slice(0, 6);
-  const src = source === "saved" ? `${import.meta.env.BASE_URL}${dish.local}` : dish.image;
+  const plate = hasPlate(dish);
+  const src = plate ? platePhoto(dish.id) : source === "saved" ? `${import.meta.env.BASE_URL}${dish.local}` : dish.image;
 
   return (
     <ScrollStage className="signature" height={260} label={s.title}>
@@ -37,7 +39,7 @@ export default function Signature({ dish, source }) {
           </Link>
         </div>
 
-        <figure className="signature__figure">
+        <figure className={`signature__figure ${plate ? "is-plate" : ""}`.trim()}>
           <img src={src} alt="" loading="lazy" decoding="async" />
           <figcaption className="signature__plate">
             <strong>{dishName(dish, isAr)}</strong>

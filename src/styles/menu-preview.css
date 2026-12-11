@@ -50,3 +50,16 @@
   .preview__grid { grid-template-columns: 1fr; }
   .dishcard__frame { aspect-ratio: 5 / 4; }
 }
+
+/* كارت من غير صورة: خط وسعر، والاسم تحته. */
+.dishcard--type .dishcard__type {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 56px;
+  padding-block: 18px 12px;
+}
+.dishcard__rule { flex: 1; height: 1px; background: var(--line); }
+.dishcard__typeprice { font-size: .84rem; font-weight: 700; color: var(--muted); }
+.dishcard--type .dishcard__name { font-size: 1.16rem; }
+.dishcard--plate .dishcard__img { object-fit: cover; }
