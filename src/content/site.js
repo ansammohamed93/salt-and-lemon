@@ -10,6 +10,6 @@ export const site = {
   map: "https://maps.google.com/?q=Alexandria,+Egypt",
   addressAr: "الإسكندرية، مصر",
   addressEn: "Alexandria, Egypt",
-  hoursAr: ["كل يوم · ١٢ الظهر — ٢ بعد نص الليل"],
+  hoursAr: ["كل يوم · 12 الظهر — 2 بعد نص الليل"],
   hoursEn: ["Daily · 12 PM — 2 AM"],
 };
