@@ -28,7 +28,7 @@ export default function DishCard({ dish, source, className = "", index = 0 }) {
       )}
       <span className="dishcard__body">
         <strong className="dishcard__name">{dishName(dish, isAr)}</strong>
-        {isAr ? <small className="dishcard__alt">{dish.name}</small> : null}
+        {isAr ? <small className="dishcard__alt"><bdi>{dish.name}</bdi></small> : null}
       </span>
     </Link>
   );

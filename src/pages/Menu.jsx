@@ -84,7 +84,7 @@ export default function Menu() {
                   </span>
                   <span className="menufeature__body">
                     <strong>{dishName(featured, isAr)}</strong>
-                    <small>{featured.name}</small>
+                    <small><bdi>{featured.name}</bdi></small>
                     <em>{ingredients(featured)}</em>
                   </span>
                   <span className="menufeature__price">{priceLabel(featured, t)}</span>
@@ -100,7 +100,7 @@ export default function Menu() {
                         <i className="menuline__lead" aria-hidden="true" />
                         <span className="menuline__price">{priceLabel(dish, t)}</span>
                       </span>
-                      <small className="menuline__en">{dish.name}</small>
+                      <small className="menuline__en"><bdi>{dish.name}</bdi></small>
                     </Link>
                   </Reveal>
                 ))}
