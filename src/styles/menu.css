@@ -90,7 +90,8 @@
 
 @media (max-width: 900px) {
   .menuband__grid { grid-template-columns: 1fr; align-items: start; gap: 14px; }
-  .menuband__aside { max-width: none; padding-block-end: 0; }
+  .menuband__aside { max-width: none; gap: 12px; }
+  .menuband__aside .eyebrow { display: none; }
   .menufeature { grid-template-columns: 96px 1fr auto; gap: 14px; padding-block: 13px; }
   .menufeature__body strong { font-size: 1.05rem; }
   .menufeature__body em { display: none; }
