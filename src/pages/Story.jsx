@@ -1,46 +1,34 @@
 import Reveal from "../components/Reveal.jsx";
-import PageHead from "../components/PageHead.jsx";
+import Parallax from "../motion/Parallax.jsx";
+import Words from "../motion/Words.jsx";
+import { dishPhoto } from "../content/photos.js";
 import { useLang } from "../hooks/useLang.jsx";
-import { photo } from "../content/photos.js";
-import "../styles/pages.css";
+import { usePageTitle } from "../hooks/usePageTitle.js";
+import "../styles/inner.css";
 
 export default function Story() {
   const { t } = useLang();
-  const s = t.story;
+  usePageTitle(`${t.story.eyebrow} — ${t.common.name}`);
+
   return (
-    <>
-      <PageHead eyebrow={s.eyebrow} title={s.title} text={s.text} />
-      <section className="page">
+    <div className="inner">
+      <header className="innerband">
         <div className="container">
-          <div className="story__points">
-          {s.points.map((point, i) => (
-            <Reveal key={point.title} className="story__point" delay={i * 70}>
-              <span className="story__num" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
-              <h2>{point.title}</h2>
-              <p>{point.text}</p>
-            </Reveal>
-          ))}
+          <p className="eyebrow">{t.story.eyebrow}</p>
+          <Words as="h1" className="innerband__title" text={t.story.title} />
+          <p className="innerband__line">{t.story.line}</p>
         </div>
+      </header>
 
-        <Reveal className="story__quote">
-          <blockquote>{s.quote}</blockquote>
-          <cite>{s.quoteBy}</cite>
-        </Reveal>
-
-        <Reveal className="story__room">
-          <h2>{s.roomTitle}</h2>
-          <p>{s.roomText}</p>
-          <div className="story__gallery">
-            {s.shots.map((shot, i) => (
-              <figure key={shot} className="story__shot">
-                <img src={photo("gallery-" + (i + 1))} alt="" loading="lazy" />
-                <figcaption>{shot}</figcaption>
-              </figure>
-            ))}
-          </div>
-        </Reveal>
+      <div className="container inner__body">
+        <Parallax className="inner__figure" shift={90}>
+          <img src={dishPhoto("53014")} alt="" loading="lazy" decoding="async" />
+        </Parallax>
+        <div className="inner__copy">
+          <Reveal as="p">{t.story.line}</Reveal>
+          <Reveal as="p" delay={80}>{t.mosaic.line}</Reveal>
         </div>
-      </section>
-    </>
+      </div>
+    </div>
   );
 }

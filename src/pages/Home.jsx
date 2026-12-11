@@ -1,94 +1,33 @@
-import { Link } from "react-router-dom";
-import Reveal from "../components/Reveal.jsx";
-import PortfolioHero from "../components/PortfolioHero.jsx";
-import Compass from "../components/Compass.jsx";
-import { useLang } from "../hooks/useLang.jsx";
-import { site } from "../content/site.js";
-import "../styles/home.css";
-
-
-const loadSite = () => import("../sites/salt-and-lemon.js");
+import Hero from "../sections/Hero.jsx";
+import Ticker from "../sections/Ticker.jsx";
+import MenuPreview from "../sections/MenuPreview.jsx";
+import Signature from "../sections/Signature.jsx";
+import Rail from "../sections/Rail.jsx";
+import Oven from "../sections/Oven.jsx";
+import Mosaic from "../sections/Mosaic.jsx";
+import StoryStrip from "../sections/StoryStrip.jsx";
+import Reviews from "../sections/Reviews.jsx";
+import VisitStrip from "../sections/VisitStrip.jsx";
+import OrderCta from "../sections/OrderCta.jsx";
+import { useMenu } from "../hooks/useMenu.js";
 
 export default function Home() {
-  const { t, isAr } = useLang();
-  const h = t.hero;
+  const { menu, source } = useMenu();
+  const signature = menu.find((d) => d.id === "53099") || menu.find((d) => d.section === "burgers");
 
   return (
     <>
-      <PortfolioHero loadSite={loadSite}>
-        <p className="light-hero__kicker">{h.eyebrow}</p>
-        <h1>{h.title}<em>{h.titleAccent}</em></h1>
-        <p className="light-hero__line">{h.text}</p>
-        <div className="light-hero__actions">
-          <Link className="btn btn--primary" to="/menu">{h.ctaMenu}</Link>
-          <Link className="btn btn--ghost" to="/visit">{h.ctaBook}</Link>
-        </div>
-      </PortfolioHero>
-
-      <section className="section">
-        <div className="container">
-          <Reveal className="section__head">
-            <span className="eyebrow">{t.compass.eyebrow}</span>
-            <h2>{t.compass.title}</h2>
-            <p>{t.compass.text}</p>
-          </Reveal>
-          <Reveal><Compass /></Reveal>
-        </div>
-      </section>
-
-      <section className="section section--alt">
-        <div className="container storystrip">
-          <Reveal className="storystrip__copy">
-            <span className="eyebrow">{t.story.eyebrow}</span>
-            <h2>{t.story.title}</h2>
-            <p>{t.story.text}</p>
-            <Link to="/story" className="link-arrow">
-              {t.nav.story}
-              <span aria-hidden="true">→</span>
-            </Link>
-          </Reveal>
-          <Reveal className="storystrip__quote" delay={80}>
-            <blockquote>{t.story.quote}</blockquote>
-            <cite>{t.story.quoteBy}</cite>
-          </Reveal>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="container">
-          <Reveal className="section__head">
-            <span className="eyebrow">{t.reviews.eyebrow}</span>
-            <h2>{t.reviews.title}</h2>
-          </Reveal>
-          <div className="reviewrow">
-            {t.reviews.items.map((item, i) => (
-              <Reveal key={item.name} className="review" delay={i * 70}>
-                <p>{item.text}</p>
-                <div className="review__who">
-                  <span className="review__initial">{item.initial}</span>
-                  <span>
-                    <strong>{item.name}</strong>
-                    <small>{item.role}</small>
-                  </span>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="visitstrip">
-        <div className="container visitstrip__inner">
-          <Reveal>
-            <span className="eyebrow">{t.visit.eyebrow}</span>
-            <h2>{t.visit.title}</h2>
-            <p>{isAr ? site.address : site.addressEn} · {t.visit.hours.map((h) => `${h.days} ${h.time}`).join(" · ")}</p>
-          </Reveal>
-          <Reveal delay={80}>
-            <Link className="btn btn--primary" to="/visit">{t.common.book}</Link>
-          </Reveal>
-        </div>
-      </section>
+      <Hero />
+      <Ticker />
+      <MenuPreview menu={menu} source={source} />
+      <Signature dish={signature} source={source} />
+      <Rail menu={menu} />
+      <Oven />
+      <Mosaic />
+      <StoryStrip />
+      <Reviews />
+      <VisitStrip />
+      <OrderCta />
     </>
   );
 }

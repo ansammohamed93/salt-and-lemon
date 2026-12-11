@@ -1,116 +1,69 @@
-/* صفحة المنيو وصفحة الطبق: صور على الورق، وخطوط رفيعة بدل الكروت. */
+.menuband { background: var(--ink); color: var(--on-ink); padding-block: calc(var(--header-h) + clamp(30px, 6vh, 70px)) clamp(28px, 5vh, 54px); }
+.menuband__title { font-size: clamp(2.6rem, 9vw, 7rem); line-height: .88; letter-spacing: -.04em; margin-block: 10px 14px; }
+.menuband__line { color: rgba(247, 239, 227, .7); max-width: 44ch; }
+.menuband__meta { display: flex; align-items: center; gap: 14px; margin-block-start: 22px; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: rgba(247, 239, 227, .55); }
+.menuband__source { padding: 4px 10px; border-radius: 999px; border: 1px solid rgba(247, 239, 227, .28); }
+.menuband__source.is-live { border-color: var(--ember-hot); color: var(--ember-hot); }
 
-.menufoot {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 10px;
-  margin-block-start: clamp(26px, 4vw, 44px);
-  padding-block-start: clamp(16px, 2.4vw, 22px);
-  border-block-start: 1px solid var(--border);
-  font-size: .8rem;
-  color: var(--text-soft);
+.menuchips {
+  position: sticky;
+  inset-block-start: var(--header-h);
+  z-index: 30;
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(12px);
+  border-block-end: 1px solid var(--line);
 }
-.menufoot p { margin: 0; }
-
-/* المنيو اللايف: القسم اللي بيتجيب من الـ API، وحالات التحميل والفشل. */
-.livemenu { padding-block-start: clamp(4px, 1vw, 10px); }
-.page__head--sub { max-width: 720px; margin-block-end: clamp(20px, 3vw, 32px); }
-.page__head--sub h2 { margin: var(--space-2) 0 var(--space-3); font-size: clamp(1.4rem, 2.6vw, 2rem); }
-.page__head--sub p { margin: 0; color: var(--text-soft); font-size: .92rem; line-height: 1.9; }
-.livemenu__grid {
-  list-style: none;
-  margin: clamp(22px, 3vw, 34px) 0 0;
-  padding: 0;
-  display: grid;
-  gap: clamp(18px, 2.6vw, 34px);
-  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+.menuchips__inner { display: flex; gap: 8px; overflow-x: auto; padding-block: 12px; scrollbar-width: none; }
+.menuchips__inner::-webkit-scrollbar { display: none; }
+.menuchip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  font-size: .88rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color .2s var(--ease), color .2s var(--ease), border-color .2s var(--ease);
 }
-.mealcard { display: flex; flex-direction: column; height: 100%; }
-.mealcard img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
-.mealcard__body { display: flex; flex-direction: column; gap: 6px; padding-block-start: 14px; }
-.mealcard__body h3 { margin: 0; font-size: 1.02rem; line-height: 1.4; transition: color .2s var(--ease); }
-.mealcard:hover .mealcard__body h3 { color: var(--primary); }
-.mealcard__meta { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; font-size: .76rem; color: var(--text-soft); }
-.mealcard__more { margin-block-start: auto; padding-block-start: 8px; font-size: .78rem; font-weight: 700; color: var(--primary); }
-.mealcard__en { margin: 0; font-size: .74rem; color: var(--text-soft); }
+.menuchip small { font-size: .7rem; opacity: .6; }
+.menuchip:hover { border-color: var(--text); }
+.menuchip.is-on { background: var(--text); color: var(--bg); border-color: var(--text); }
 
-.livemenu__state {
+.menu-page__body { padding-block: clamp(30px, 5vw, 60px) clamp(60px, 8vw, 110px); display: grid; gap: clamp(34px, 5vw, 64px); }
+.menu-group__title {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding-block: clamp(18px, 2.6vw, 26px);
-  border-block: 1px solid var(--border);
-  color: var(--text-soft);
+  gap: 18px;
+  font-size: clamp(1.3rem, 2.6vw, 2rem);
+  margin-block-end: 18px;
 }
-.livemenu__state p { margin: 0; font-size: .9rem; }
-.livemenu__spinner {
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
-  border: 2px solid var(--border);
-  border-block-start-color: var(--accent);
-  animation: lspin 900ms linear infinite;
+.menu-group__title i { flex: 1; height: 1px; background: var(--line); }
+.menu-group__list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px 30px; }
+
+.menrow {
+  display: grid;
+  grid-template-columns: 84px 1fr auto auto;
+  align-items: center;
+  gap: 16px;
+  padding-block: 12px;
+  border-block-end: 1px solid var(--line);
+  transition: transform .3s var(--ease);
 }
-@keyframes lspin { to { transform: rotate(360deg); } }
-@media (prefers-reduced-motion: reduce) { .livemenu__spinner { animation: none; } }
-.livemenu__source { margin: clamp(18px, 2.6vw, 26px) 0 0; font-size: .8rem; color: var(--text-soft); }
+.menrow:hover { transform: translate3d(4px, 0, 0); }
+.menrow__photo { width: 84px; aspect-ratio: 1 / 1; overflow: hidden; border-radius: var(--radius); background: var(--bg-2); }
+.menrow__photo img { width: 100%; height: 100%; object-fit: cover; }
+.menrow__body { display: grid; gap: 2px; min-width: 0; }
+.menrow__body strong { font-size: 1rem; font-weight: 700; }
+.menrow__body small { font-size: .78rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.menrow__price { font-size: .9rem; font-weight: 700; white-space: nowrap; }
+.menrow__arrow { width: 26px; height: 1px; background: var(--text); opacity: .35; transition: width .3s var(--ease), opacity .3s var(--ease); }
+.menrow:hover .menrow__arrow { width: 40px; opacity: 1; }
 
-/* صفحة الطبق */
-.dish__back { display: inline-flex; align-items: center; gap: 8px; margin-block-end: var(--space-5); font-size: .86rem; font-weight: 700; color: var(--text-soft); }
-.dish__back:hover { color: var(--primary); }
-[dir="rtl"] .dish__back span { transform: scaleX(-1); }
-.dish__head { max-width: 700px; margin-block-end: clamp(24px, 3.4vw, 38px); }
-.dish__head h1 { font-size: clamp(1.9rem, 3.6vw, 2.8rem); line-height: 1.15; margin: var(--space-3) 0; }
-.dish__head p { margin: 0; color: var(--text-soft); line-height: 1.9; }
-.dish__en { margin: 0 0 var(--space-3); font-size: .9rem; color: var(--text-soft); }
-.dish__photo { margin: 0 0 clamp(24px, 3.4vw, 40px); }
-.dish__photo img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
-.dish__actions { display: flex; flex-wrap: wrap; gap: 10px; margin-block: clamp(20px, 3vw, 30px); }
-.dish__pairs { margin-block-start: clamp(26px, 4vw, 44px); padding-block-start: clamp(20px, 3vw, 30px); border-block-start: 1px solid var(--border); }
-.dish__pairs h2 { margin: 0 0 6px; font-size: clamp(1.15rem, 1.8vw, 1.4rem); }
-.dish__pairs p { margin: 0 0 var(--space-4); font-size: .88rem; color: var(--text-soft); }
-.dish__pairs-grid { display: grid; gap: 0; }
-.pair {
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  padding-block: 14px;
-  border-block-end: 1px solid var(--border);
-  font-size: .9rem;
+@media (max-width: 900px) {
+  .menu-group__list { grid-template-columns: 1fr; }
+  .menrow { grid-template-columns: 68px 1fr auto; }
+  .menrow__photo { width: 68px; }
+  .menrow__arrow { display: none; }
 }
-.pair:first-child { border-block-start: 1px solid var(--border); }
-.pair:hover strong { color: var(--primary); }
-.pair strong { font-family: var(--font-display); transition: color .2s var(--ease); }
-
-/* الوصفة الأصلية */
-.recipe { margin-block-start: clamp(30px, 4.4vw, 52px); padding-block-start: clamp(22px, 3.2vw, 34px); border-block-start: 1px solid var(--border); }
-.recipe__head { margin-block-end: clamp(18px, 2.6vw, 26px); }
-.recipe__head h2 { margin: 0 0 6px; font-size: clamp(1.15rem, 1.8vw, 1.4rem); }
-.recipe__head p { margin: 0; font-size: .84rem; color: var(--text-soft); line-height: 1.8; }
-.recipe .meal__two { margin-block-start: 0; }
-
-/* صفحة طبق من المنيو اللايف */
-.meal__facts { display: flex; flex-wrap: wrap; gap: var(--space-5); align-items: flex-end; justify-content: space-between; margin-block: var(--space-5); }
-.meal__facts dl { display: flex; flex-wrap: wrap; gap: var(--space-5); margin: 0; }
-.meal__facts dt { margin-block-end: 4px; font-size: .7rem; font-weight: 700; color: var(--text-soft); }
-.meal__facts dd { margin: 0; font-weight: 600; }
-.meal__two { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: var(--space-6); margin-block-start: var(--space-6); }
-.meal__two h2, .meal__drivers h2 { margin: 0 0 var(--space-3); font-size: 1.15rem; }
-.meal__ingredients { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
-.meal__ingredients li { display: flex; justify-content: space-between; gap: 12px; padding-block: 9px; border-block-end: 1px solid var(--border); font-size: .9rem; }
-.meal__ingredients li:first-child { border-block-start: 1px solid var(--border); }
-.meal__ingredients em { font-style: normal; color: var(--text-soft); }
-.meal__steps { margin: 0; padding-inline-start: 1.2em; display: grid; gap: var(--space-3); }
-.meal__steps li::marker { color: var(--accent-ink); font-weight: 700; }
-.meal__steps p { margin: 0; font-size: .92rem; line-height: 1.85; color: var(--text-soft); }
-.meal__drivers { margin-block-start: clamp(26px, 3.6vw, 40px); padding-block-start: clamp(18px, 2.6vw, 26px); border-block-start: 1px solid var(--border); }
-.meal__drivers p { margin: 0 0 var(--space-3); font-size: .86rem; color: var(--text-soft); }
-.meal__drivers ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-.meal__drivers li { display: flex; align-items: baseline; gap: 8px; padding: 4px 12px; font-size: .82rem; border: 1px solid var(--border); border-radius: var(--pill); }
-.meal__drivers em { font-style: normal; font-size: .72rem; font-weight: 700; color: var(--accent-ink); }
-@media (max-width: 760px) { .meal__two { grid-template-columns: 1fr; } }
-@media (min-width: 620px) { .dish__pairs-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 24px; } }
-
-/* نص إنجليزي جوه صفحة عربية: الترتيب بيتظبط لوحده، والمحاذاة بتفضل على بداية السطر العربي */
-.auto { unicode-bidi: plaintext; text-align: start; }

@@ -1,32 +1,33 @@
 import Reveal from "../components/Reveal.jsx";
-import PageHead from "../components/PageHead.jsx";
+import Words from "../motion/Words.jsx";
 import { useLang } from "../hooks/useLang.jsx";
-import "../styles/pages.css";
+import { usePageTitle } from "../hooks/usePageTitle.js";
+import "../styles/inner.css";
 
 export default function Reviews() {
   const { t } = useLang();
   const r = t.reviews;
+  usePageTitle(`${r.eyebrow} — ${t.common.name}`);
+
   return (
-    <>
-      <PageHead eyebrow={r.eyebrow} title={r.title} />
-      <section className="page">
+    <div className="inner">
+      <header className="innerband">
         <div className="container">
-          <div className="reviews__grid">
-          {r.items.map((item, i) => (
-            <Reveal key={item.name} className="review review--page" delay={i * 70}>
-              <p>{item.text}</p>
-              <div className="review__who">
-                <span className="review__initial">{item.initial}</span>
-                <span>
-                  <strong>{item.name}</strong>
-                  <small>{item.role}</small>
-                </span>
-              </div>
-            </Reveal>
-          ))}
-          </div>
+          <p className="eyebrow">{r.eyebrow}</p>
+          <Words as="h1" className="innerband__title" text={r.title} />
         </div>
-      </section>
-    </>
+      </header>
+      <div className="container inner__quotes">
+        {r.items.map((item, i) => (
+          <Reveal key={item.name} delay={i * 80}>
+            <blockquote className="reviews__card">
+              <span className="reviews__mark" aria-hidden="true">”</span>
+              <p>{item.text}</p>
+              <footer><strong>{item.name}</strong><small>{item.role}</small></footer>
+            </blockquote>
+          </Reveal>
+        ))}
+      </div>
+    </div>
   );
 }

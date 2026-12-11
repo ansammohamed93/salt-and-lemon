@@ -1,7 +1,7 @@
 import { createContext, useContext, useEffect, useMemo, useState } from "react";
 
 const ThemeContext = createContext(null);
-const STORE_KEY = "salt-and-lemon:theme";
+const STORE_KEY = "forn:theme";
 
 export function ThemeProvider({ children }) {
   const [theme, setTheme] = useState(() => {

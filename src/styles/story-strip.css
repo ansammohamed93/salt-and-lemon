@@ -1,0 +1,16 @@
+.storystrip { background: var(--bg-2); }
+.storystrip__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(24px, 6vw, 80px);
+  align-items: center;
+}
+.storystrip__title { font-size: clamp(1.9rem, 4.6vw, 3.6rem); margin-block: 14px 14px; }
+.storystrip__line { color: var(--muted); max-width: 40ch; margin-block-end: 26px; }
+.storystrip__figure { margin: 0; aspect-ratio: 4 / 5; overflow: hidden; border-radius: var(--radius); }
+.storystrip__figure img { width: 100%; height: 100%; object-fit: cover; }
+
+@media (max-width: 900px) {
+  .storystrip__inner { grid-template-columns: 1fr; }
+  .storystrip__figure { aspect-ratio: 5 / 4; }
+}

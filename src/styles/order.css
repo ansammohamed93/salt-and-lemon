@@ -1,0 +1,10 @@
+.ordercta { background: var(--ember); color: var(--on-ember); }
+.ordercta__inner {
+  display: grid;
+  gap: 16px;
+  justify-items: start;
+  padding-block: clamp(56px, 9vw, 120px);
+}
+.ordercta__title { font-size: clamp(3rem, 12vw, 9rem); line-height: .86; letter-spacing: -.04em; }
+.ordercta__line { font-size: clamp(.95rem, 1.5vw, 1.15rem); opacity: .82; }
+.ordercta .btn--ink { margin-block-start: 8px; }

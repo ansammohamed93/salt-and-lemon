@@ -1,0 +1,14 @@
+.ticker {
+  background: var(--ember);
+  color: var(--on-ember);
+  padding-block: clamp(10px, 1.6vw, 18px);
+  border-block: 1px solid color-mix(in srgb, var(--on-ember) 20%, transparent);
+}
+.ticker .marquee__item {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(1.5rem, 3.6vw, 3rem);
+  letter-spacing: -.02em;
+  text-transform: uppercase;
+}
+.ticker .marquee__dot { width: 9px; height: 9px; opacity: .8; }

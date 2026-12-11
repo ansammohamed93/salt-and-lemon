@@ -7,6 +7,7 @@ import { ThemeProvider } from "./hooks/useTheme.jsx";
 
 import "./styles/variables.css";
 import "./styles/base.css";
+import "./styles/motion.css";
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 

@@ -12,12 +12,12 @@ export default function Footer() {
   return (
     <footer className="footer">
       <div className="container">
-        <div className="footer__grid">
-          <div className="footer__col">
-            <span className="footer__brand">{isAr ? t.common.name : t.common.nameEn}</span>
-            <p>{f.blurb}</p>
-          </div>
+        <div className="footer__top">
+          <Link to="/" className="footer__brand">{t.common.name}</Link>
+          <p className="footer__blurb">{f.blurb}</p>
+        </div>
 
+        <div className="footer__grid">
           <div className="footer__col">
             <h3>{f.linksTitle}</h3>
             <ul>
@@ -31,28 +31,24 @@ export default function Footer() {
           <div className="footer__col">
             <h3>{f.contactTitle}</h3>
             <ul>
-              <li><span>{isAr ? site.address : site.addressEn}</span></li>
-              <li><Contacts labels={{ whatsapp: t.common.whatsapp, call: t.common.call, email: t.common.email, map: t.common.map }} /></li>
+              <li><span>{isAr ? site.addressAr : site.addressEn}</span></li>
+              <li><a href={site.phoneHref} dir="ltr">{site.phone}</a></li>
+              <li><Contacts /></li>
             </ul>
           </div>
 
           <div className="footer__col">
             <h3>{f.hoursTitle}</h3>
             <ul>
-              {t.visit.hours.map((h) => (
-                <li key={h.days}>
-                  <span>{h.days}</span>
-                  <strong dir="auto">{h.time}</strong>
-                </li>
+              {(isAr ? site.hoursAr : site.hoursEn).map((line) => (
+                <li key={line}><span>{line}</span></li>
               ))}
-              <li><span>{t.visit.kitchenNote}</span></li>
             </ul>
           </div>
         </div>
 
         <div className="footer__bottom">
-          <span>© {year} {isAr ? t.common.name : t.common.nameEn}. {f.rights}</span>
-          <span>{f.credit.replace("{name}", site.credit)}</span>
+          <span>© {year} {t.common.name}. {f.rights}</span>
         </div>
       </div>
     </footer>
