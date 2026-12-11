@@ -29,10 +29,10 @@ export default function Menu() {
       <header className="menuband">
         <div className="container menuband__grid">
           <div className="menuband__main">
-            <p className="eyebrow">{t.menu.eyebrow}</p>
             <Words as="h1" className="menuband__title" text={t.menuPage.title} />
           </div>
           <div className="menuband__aside">
+            <p className="eyebrow">{t.menu.eyebrow}</p>
             <p className="menuband__line">{t.menuPage.line}</p>
             <p className="menuband__meta">
               <span>
