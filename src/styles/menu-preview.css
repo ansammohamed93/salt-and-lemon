@@ -62,4 +62,5 @@
 .dishcard__rule { flex: 1; height: 1px; background: var(--line); }
 .dishcard__typeprice { font-size: .84rem; font-weight: 700; color: var(--muted); }
 .dishcard--type .dishcard__name { font-size: 1.16rem; }
-.dishcard--plate .dishcard__img { object-fit: cover; }
+.dishcard--plate .dishcard__frame { background: #d13b12; }
+.dishcard--plate .dishcard__img { object-fit: contain; }
